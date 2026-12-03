@@ -4,7 +4,7 @@ Hier liegen die Inhalte der App SDG-Kompass (17 Nachhaltigkeitsziele und Bildung
 
 | Datei | Inhalt |
 |---|---|
-| `sdgs.json`, `geschichte.json`, `bne.json`, `kultur.json`, `dilemmas.json` | Texte, Fakten und Quellen |
+| `sdgs.json`, `geschichte.json`, `bne.json`, `kultur.json` | Texte, Fakten und Quellen |
 | `termine.json`, `links.json` | Termine und Links |
 | `ueberregional.json` | bundesweite Organisationen und Landesnetzwerke |
 | `akteure.json` | Orte und Postleitzahlen |
