@@ -1,0 +1,814 @@
+{
+ "stand": "2026-12-03",
+ "hinweis": "Termine am 2. Dezember 2026 geprüft. Bei großen Veranstaltungen kann sich etwas ändern, schau vorher auf die verlinkte Seite.",
+ "termine": [
+  {
+   "id": "bildung",
+   "titel": "Internationaler Tag der Bildung",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 1,
+    "tag": 24
+   },
+   "text": "UN-Tag für das Recht auf Bildung.",
+   "sdgs": [
+    4
+   ],
+   "bne": true
+  },
+  {
+   "id": "wissenschaft",
+   "titel": "Tag der Frauen und Mädchen in der Wissenschaft",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 2,
+    "tag": 11
+   },
+   "text": "Für mehr Frauen in Forschung und Technik.",
+   "sdgs": [
+    5,
+    9
+   ]
+  },
+  {
+   "id": "gerechtigkeit",
+   "titel": "Welttag der sozialen Gerechtigkeit",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 2,
+    "tag": 20
+   },
+   "text": "Gegen Armut, Ausgrenzung und ungleiche Chancen.",
+   "sdgs": [
+    1,
+    8,
+    10
+   ]
+  },
+  {
+   "id": "artenschutz",
+   "titel": "Tag des Artenschutzes",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 3,
+    "tag": 3
+   },
+   "text": "UN-Welttag der wildlebenden Tiere und Pflanzen.",
+   "sdgs": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "frauentag",
+   "titel": "Internationaler Frauentag",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 3,
+    "tag": 8
+   },
+   "text": "Für Gleichberechtigung und Frauenrechte weltweit.",
+   "sdgs": [
+    5
+   ]
+  },
+  {
+   "id": "waelder",
+   "titel": "Internationaler Tag der Wälder",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 3,
+    "tag": 21
+   },
+   "text": "Wälder schützen, nachhaltig nutzen.",
+   "sdgs": [
+    13,
+    15
+   ]
+  },
+  {
+   "id": "rassismus",
+   "titel": "Internationaler Tag gegen Rassismus",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 3,
+    "tag": 21
+   },
+   "text": "UN-Tag zur Überwindung von Rassendiskriminierung.",
+   "sdgs": [
+    10,
+    16
+   ]
+  },
+  {
+   "id": "wasser",
+   "titel": "Weltwassertag",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 3,
+    "tag": 22
+   },
+   "text": "Jedes Jahr mit einem neuen Schwerpunktthema rund ums Wasser.",
+   "url": "https://www.unwater.org",
+   "sdgs": [
+    6
+   ]
+  },
+  {
+   "id": "earthhour",
+   "titel": "Earth Hour",
+   "art": "aktion",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-20",
+    "danach": {
+     "typ": "monat",
+     "monat": 3,
+     "hinweis": "jährlich im März"
+    }
+   },
+   "zeit": "20:30–21:30 Uhr",
+   "text": "Weltweit gehen für eine Stunde die Lichter aus – ein Zeichen für Klima- und Naturschutz.",
+   "url": "https://www.wwf.de/earth-hour",
+   "sdgs": [
+    7,
+    13,
+    15
+   ]
+  },
+  {
+   "id": "gesundheit",
+   "titel": "Weltgesundheitstag",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 4,
+    "tag": 7
+   },
+   "text": "Gründungstag der Weltgesundheitsorganisation.",
+   "url": "https://www.who.int",
+   "sdgs": [
+    3
+   ]
+  },
+  {
+   "id": "denkmal",
+   "titel": "Internationaler Denkmaltag",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 4,
+    "tag": 18
+   },
+   "text": "Welttag des Kulturerbes – Kultur als Säule der Nachhaltigkeit.",
+   "sdgs": [
+    11
+   ],
+   "kultur": true
+  },
+  {
+   "id": "erde",
+   "titel": "Tag der Erde",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 4,
+    "tag": 22
+   },
+   "text": "Internationaler Tag der Mutter Erde.",
+   "sdgs": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "buch",
+   "titel": "Welttag des Buches",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 4,
+    "tag": 23
+   },
+   "text": "UNESCO-Tag für das Lesen, die Bücher und die Rechte der Autorinnen und Autoren.",
+   "sdgs": [
+    4
+   ],
+   "kultur": true
+  },
+  {
+   "id": "kulturvielfalt",
+   "titel": "Welttag der kulturellen Vielfalt",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 5,
+    "tag": 21
+   },
+   "text": "UN-Welttag der kulturellen Vielfalt für Dialog und Entwicklung – der Tag der vierten Säule.",
+   "sdgs": [
+    4,
+    11,
+    16
+   ],
+   "kultur": true,
+   "bne": true
+  },
+  {
+   "id": "biodiv",
+   "titel": "Internationaler Tag der biologischen Vielfalt",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 5,
+    "tag": 22
+   },
+   "text": "Für den Schutz der Artenvielfalt.",
+   "sdgs": [
+    14,
+    15
+   ]
+  },
+  {
+   "id": "umwelt",
+   "titel": "Weltumwelttag",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 6,
+    "tag": 5
+   },
+   "text": "Größter UN-Aktionstag für die Umwelt, jedes Jahr mit eigenem Gastgeberland.",
+   "url": "https://www.worldenvironmentday.global",
+   "sdgs": [
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "ozean",
+   "titel": "Welttag der Ozeane",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 6,
+    "tag": 8
+   },
+   "text": "Für saubere und lebendige Meere.",
+   "sdgs": [
+    14
+   ]
+  },
+  {
+   "id": "kinderarbeit",
+   "titel": "Welttag gegen Kinderarbeit",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 6,
+    "tag": 12
+   },
+   "text": "Ausgerufen von der Internationalen Arbeitsorganisation.",
+   "sdgs": [
+    8,
+    16
+   ]
+  },
+  {
+   "id": "flucht",
+   "titel": "Weltflüchtlingstag",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 6,
+    "tag": 20
+   },
+   "text": "Aufmerksamkeit für Menschen auf der Flucht.",
+   "url": "https://www.uno-fluechtlingshilfe.de",
+   "sdgs": [
+    10,
+    16
+   ]
+  },
+  {
+   "id": "hlpf",
+   "titel": "Hochrangiges Politisches Forum (HLPF)",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-07-06",
+    "bis": "2027-07-16",
+    "danach": {
+     "typ": "monat",
+     "monat": 7,
+     "hinweis": "jährlich im Juli"
+    }
+   },
+   "ort": "New York",
+   "text": "Hier berichten die Staaten bei den Vereinten Nationen, wie weit sie bei den 17 Zielen sind.",
+   "url": "https://hlpf.un.org",
+   "sdgs": [
+    17
+   ],
+   "bne": true
+  },
+  {
+   "id": "jugend",
+   "titel": "Internationaler Tag der Jugend",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 8,
+    "tag": 12
+   },
+   "text": "UN-Tag für die Anliegen junger Menschen.",
+   "sdgs": [
+    4,
+    8,
+    17
+   ],
+   "bne": true
+  },
+  {
+   "id": "alpha",
+   "titel": "Weltalphabetisierungstag",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 9,
+    "tag": 8
+   },
+   "text": "Lesen und Schreiben für alle.",
+   "sdgs": [
+    4
+   ]
+  },
+  {
+   "id": "demokratie",
+   "titel": "Internationaler Tag der Demokratie",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 9,
+    "tag": 15
+   },
+   "text": "Für Mitbestimmung und starke Institutionen.",
+   "sdgs": [
+    16
+   ]
+  },
+  {
+   "id": "dan",
+   "titel": "Deutsche Aktionstage Nachhaltigkeit",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-09-18",
+    "bis": "2027-10-08",
+    "danach": {
+     "typ": "monat",
+     "monat": 9,
+     "hinweis": "jährlich 18. September bis 8. Oktober"
+    }
+   },
+   "ort": "bundesweit",
+   "text": "Tausende Aktionen in ganz Deutschland – jede und jeder kann mitmachen oder eine eigene Aktion anmelden. Teil der Europäischen Nachhaltigkeitswoche.",
+   "url": "https://gemeinschaftswerk-nachhaltigkeit.de/aktionstage",
+   "sdgs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "bne": true
+  },
+  {
+   "id": "esdw",
+   "titel": "Europäische Nachhaltigkeitswoche",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-09-18",
+    "bis": "2027-10-08",
+    "danach": {
+     "typ": "monat",
+     "monat": 9,
+     "hinweis": "jährlich 18. September bis 8. Oktober"
+    }
+   },
+   "ort": "europaweit",
+   "text": "European Sustainable Development Week – Aktionen in ganz Europa.",
+   "url": "https://www.esdn.eu/esdw",
+   "sdgs": [
+    17
+   ],
+   "bne": true
+  },
+  {
+   "id": "fairewoche",
+   "titel": "Faire Woche",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-09-10",
+    "bis": "2027-09-24",
+    "danach": {
+     "typ": "monat",
+     "monat": 9,
+     "hinweis": "jährlich im September"
+    }
+   },
+   "ort": "bundesweit",
+   "text": "Die größte Aktionswoche des Fairen Handels in Deutschland.",
+   "url": "https://www.faire-woche.de",
+   "sdgs": [
+    1,
+    8,
+    12
+   ],
+   "bne": true
+  },
+  {
+   "id": "frieden",
+   "titel": "Internationaler Tag des Friedens",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 9,
+    "tag": 21
+   },
+   "text": "UN-Weltfriedenstag.",
+   "sdgs": [
+    16
+   ]
+  },
+  {
+   "id": "agenda",
+   "titel": "Jahrestag der Agenda 2030",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 9,
+    "tag": 25
+   },
+   "text": "Am 25. September 2015 wurden die 17 Ziele beschlossen.",
+   "sdgs": [
+    17
+   ],
+   "bne": true
+  },
+  {
+   "id": "lehrer",
+   "titel": "Weltlehrertag",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 10,
+    "tag": 5
+   },
+   "text": "Ein Tag für alle, die unterrichten.",
+   "sdgs": [
+    4
+   ]
+  },
+  {
+   "id": "katastrophe",
+   "titel": "Internationaler Tag der Katastrophenvorsorge",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 10,
+    "tag": 13
+   },
+   "text": "Vorsorge gegen Fluten, Dürren und Stürme.",
+   "sdgs": [
+    11,
+    13
+   ]
+  },
+  {
+   "id": "ernaehrung",
+   "titel": "Welternährungstag",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 10,
+    "tag": 16
+   },
+   "text": "Gründungstag der Welternährungsorganisation FAO.",
+   "url": "https://www.fao.org",
+   "sdgs": [
+    2
+   ]
+  },
+  {
+   "id": "armut",
+   "titel": "Internationaler Tag für die Beseitigung der Armut",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 10,
+    "tag": 17
+   },
+   "text": "Welttag gegen Armut.",
+   "sdgs": [
+    1,
+    10
+   ]
+  },
+  {
+   "id": "un",
+   "titel": "Tag der Vereinten Nationen",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 10,
+    "tag": 24
+   },
+   "text": "Am 24. Oktober 1945 trat die UN-Charta in Kraft.",
+   "sdgs": [
+    16,
+    17
+   ]
+  },
+  {
+   "id": "staedte",
+   "titel": "Welttag der Städte",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 10,
+    "tag": 31
+   },
+   "text": "Für lebenswerte, nachhaltige Städte.",
+   "sdgs": [
+    11
+   ]
+  },
+  {
+   "id": "cop",
+   "titel": "UN-Klimakonferenz (COP32)",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-11-08",
+    "bis": "2027-11-19",
+    "danach": {
+     "typ": "monat",
+     "monat": 11,
+     "hinweis": "jährlich im Herbst"
+    }
+   },
+   "ort": "Addis Abeba, Äthiopien",
+   "text": "Die Staaten verhandeln über den weltweiten Klimaschutz.",
+   "url": "https://unfccc.int",
+   "sdgs": [
+    13,
+    17
+   ]
+  },
+  {
+   "id": "toilette",
+   "titel": "Welttoilettentag",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 11,
+    "tag": 19
+   },
+   "text": "Klingt lustig, ist ernst: Milliarden Menschen fehlt eine sichere Toilette.",
+   "sdgs": [
+    6
+   ]
+  },
+  {
+   "id": "kinderrechte",
+   "titel": "Internationaler Tag der Kinderrechte",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 11,
+    "tag": 20
+   },
+   "text": "Jahrestag der UN-Kinderrechtskonvention.",
+   "sdgs": [
+    4,
+    10,
+    16
+   ]
+  },
+  {
+   "id": "gewalt",
+   "titel": "Internationaler Tag gegen Gewalt an Frauen",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 11,
+    "tag": 25
+   },
+   "text": "Auftakt der „Orange Days“ bis zum 10. Dezember.",
+   "sdgs": [
+    5,
+    16
+   ]
+  },
+  {
+   "id": "dnt",
+   "titel": "Deutscher Nachhaltigkeitspreis: Kongress und Verleihung",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2026-12-03",
+    "bis": "2026-12-04",
+    "danach": {
+     "typ": "monat",
+     "monat": 12,
+     "hinweis": "jährlich um den Monatswechsel November/Dezember"
+    }
+   },
+   "ort": "Düsseldorf",
+   "text": "Kongress mit Verleihung des Deutschen Nachhaltigkeitspreises.",
+   "url": "https://www.nachhaltigkeitspreis.de",
+   "sdgs": [
+    8,
+    9,
+    12,
+    13,
+    17
+   ]
+  },
+  {
+   "id": "ehrenamt",
+   "titel": "Internationaler Tag des Ehrenamts",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 12,
+    "tag": 5
+   },
+   "text": "Danke an alle, die sich freiwillig engagieren.",
+   "sdgs": [
+    17
+   ]
+  },
+  {
+   "id": "boden",
+   "titel": "Weltbodentag",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 12,
+    "tag": 5
+   },
+   "text": "Gesunde Böden sind die Grundlage unserer Ernährung.",
+   "sdgs": [
+    2,
+    15
+   ]
+  },
+  {
+   "id": "menschenrechte",
+   "titel": "Tag der Menschenrechte",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 12,
+    "tag": 10
+   },
+   "text": "Jahrestag der Allgemeinen Erklärung der Menschenrechte von 1948.",
+   "sdgs": [
+    10,
+    16
+   ]
+  },
+  {
+   "id": "migration",
+   "titel": "Internationaler Tag der Migrantinnen und Migranten",
+   "art": "aktionstag",
+   "regel": {
+    "typ": "jaehrlich",
+    "monat": 12,
+    "tag": 18
+   },
+   "text": "Für die Rechte von Menschen, die ihre Heimat verlassen.",
+   "sdgs": [
+    10
+   ]
+  },
+  {
+   "id": "sdggipfel",
+   "titel": "SDG-Gipfel der Vereinten Nationen",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-09-01",
+    "bis": "2027-09-30",
+    "nurMonat": true,
+    "hinweis": "September 2027, genaue Tage stehen noch nicht fest"
+   },
+   "ort": "New York",
+   "text": "Alle vier Jahre ziehen die Staats- und Regierungschefs Bilanz zu den 17 Zielen.",
+   "url": "https://hlpf.un.org",
+   "sdgs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "bne": false
+  },
+  {
+   "id": "bukopb",
+   "titel": "Bundeskongress Politische Bildung",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-06-24",
+    "bis": "2027-06-26"
+   },
+   "ort": "Augsburg",
+   "text": "Großer Fachkongress der politischen Bildung, veranstaltet von der Bundeszentrale für politische Bildung und Partnern.",
+   "url": "https://www.bpb.de/veranstaltungen/veranstaltungskalender/579114/bundeskongress-politische-bildung-2027/",
+   "sdgs": [
+    4,
+    16
+   ]
+  },
+  {
+   "id": "offenesdenkmal",
+   "titel": "Tag des offenen Denkmals",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-09-12",
+    "danach": {
+     "typ": "monat",
+     "monat": 9,
+     "hinweis": "jährlich am zweiten Sonntag im September"
+    }
+   },
+   "ort": "bundesweit",
+   "text": "Denkmäler in ganz Deutschland öffnen ihre Türen. Organisiert von der Deutschen Stiftung Denkmalschutz.",
+   "url": "https://www.denkmalschutz.de",
+   "sdgs": [
+    4,
+    11
+   ],
+   "kultur": true
+  },
+  {
+   "id": "nairobi",
+   "titel": "UNESCO-Weltkonferenz zu BNE",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-13",
+    "bis": "2027-01-15"
+   },
+   "ort": "Nairobi, Kenia",
+   "text": "Halbzeit beim Programm „BNE 2030“: Staaten, Jugendvertretungen und Organisationen ziehen Bilanz und beraten, wie es weitergeht. Teilnahme nur auf Einladung.",
+   "url": "https://www.unesco.org/en/sustainable-development/education/2027-conference",
+   "sdgs": [
+    4
+   ],
+   "bne": true
+  }
+ ]
+}

@@ -1,0 +1,951 @@
+[
+  {
+    "nr": 1,
+    "kurz": "Keine Armut",
+    "ziel": "Armut in allen ihren Formen und überall beenden.",
+    "claim": "Niemand soll von weniger leben müssen, als zum Leben reicht.",
+    "einleitung": "Armut heißt nicht nur wenig Geld. Wer arm ist, hat oft keinen sicheren Zugang zu Essen, sauberem Wasser, Schule, Ärztin oder Arzt – und wenig Mitsprache. Ziel 1 will extreme Armut weltweit beenden und Menschen so absichern, dass eine Krise sie nicht sofort aus der Bahn wirft.",
+    "worum": [
+      "1.1 – Extreme Armut überall beseitigen.",
+      "1.2 – Den Anteil der Menschen, die nach der Definition ihres Landes arm sind, mindestens halbieren.",
+      "1.3 – Soziale Sicherungssysteme für alle aufbauen.",
+      "1.4 – Gleiche Rechte auf Land, Eigentum, Grundversorgung und neue Technologien.",
+      "1.5 – Arme Menschen widerstandsfähiger machen gegen Klimaextreme, Katastrophen und Krisen."
+    ],
+    "fakten": [
+      {
+        "text": "Rund 811 Millionen Menschen leben 2026 nach Schätzung der Weltbank in extremer Armut. Das ist etwa jeder zehnte Mensch. Die Grenze liegt seit 2025 bei 3 US-Dollar pro Tag.",
+        "quelle": "Weltbank, 2026",
+        "url": "https://www.worldbank.org/en/topic/poverty"
+      },
+      {
+        "text": "2025 galt in Deutschland etwa jede sechste Person als armutsgefährdet (16,1 Prozent). Sie hat weniger als 60 Prozent des mittleren Einkommens.",
+        "quelle": "Statistisches Bundesamt, 2026",
+        "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Lebensbedingungen-Armutsgefaehrdung/_inhalt.html"
+      }
+    ],
+    "handeln": [
+      "Informier Dich, wie Armut bei uns aussieht: Tafeln, Kinderarmut, Wohnungslosigkeit.",
+      "Engagier Dich ehrenamtlich, zum Beispiel bei Lernpatenschaften oder Kleiderkammern.",
+      "Kauf fair gehandelte Produkte – Mindestpreise können Einkommen absichern.",
+      "Sprich das Thema an: Armut ist kein persönliches Versagen."
+    ],
+    "kultur": "Teilhabe an Kultur ist ein Menschenrecht. Kulturtafeln, ermäßigte Eintritte oder kostenlose Angebote entscheiden mit darüber, ob Armut auch soziale Ausgrenzung bedeutet.",
+    "saeulen": [
+      "sozial",
+      "oekonomisch",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "UN: Ziel 1 im Detail",
+        "url": "https://sdgs.un.org/goals/goal1",
+        "text": "Unterziele, Indikatoren und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/1/",
+        "text": "Statistisches Bundesamt: Daten zu Ziel 1"
+      },
+      {
+        "titel": "Weltbank: Armut",
+        "url": "https://www.worldbank.org/en/topic/poverty",
+        "text": "Zahlen und Berichte zur weltweiten Armut (Englisch)"
+      }
+    ]
+  },
+  {
+    "nr": 2,
+    "kurz": "Kein Hunger",
+    "ziel": "Den Hunger beenden, Ernährungssicherheit und eine bessere Ernährung erreichen und eine nachhaltige Landwirtschaft fördern.",
+    "claim": "Genug Essen für alle – und so angebaut, dass es morgen auch noch reicht.",
+    "einleitung": "Die Welt produziert genug Nahrung für alle. Trotzdem hungern Hunderte Millionen Menschen – wegen Armut, Kriegen, Klimaextremen und ungleicher Verteilung. Ziel 2 verbindet zwei Aufgaben: Hunger beenden und Landwirtschaft so gestalten, dass Böden, Wasser und Artenvielfalt erhalten bleiben.",
+    "worum": [
+      "2.1 – Hunger beenden: Alle Menschen haben das ganze Jahr genug sichere und nahrhafte Nahrung.",
+      "2.2 – Alle Formen von Fehlernährung beenden.",
+      "2.3 – Produktivität und Einkommen kleiner Bäuerinnen und Bauern verdoppeln.",
+      "2.4 – Nachhaltige, widerstandsfähige Landwirtschaft.",
+      "2.5 – Die genetische Vielfalt von Saatgut, Kulturpflanzen und Nutztieren bewahren. Das sollte bis 2020 gelingen und wurde verfehlt."
+    ],
+    "fakten": [
+      {
+        "text": "2025 hungerten rund 645 Millionen Menschen, etwa jeder dreizehnte Mensch. Die Zahl sinkt, aber zu langsam für das Ziel 2030.",
+        "quelle": "FAO u. a., Welternährungsbericht 2026",
+        "url": "https://www.welthungerhilfe.de/hunger"
+      },
+      {
+        "text": "2022 landeten weltweit rund 1,05 Milliarden Tonnen Lebensmittel aus Haushalten, Gastronomie und Handel im Müll. Rund 60 Prozent davon kamen aus Privathaushalten.",
+        "quelle": "UNEP Food Waste Index 2024",
+        "url": "https://unric.org/de/unep-ein-fuenftel-aller-lebensmittel-wird-verschwendet-waehrend-783-millionen-menschen-hungern/"
+      }
+    ],
+    "handeln": [
+      "Plan Deinen Einkauf und rette Reste – Lebensmittel wegwerfen ist Hunger-Thema und Klima-Thema.",
+      "Iss öfter pflanzlich, regional und saisonal.",
+      "Probier Foodsharing oder Apps gegen Lebensmittelverschwendung aus.",
+      "Unterstütze fairen Handel, damit Kleinbauern von ihrer Arbeit leben können."
+    ],
+    "kultur": "Esskultur ist Kultur: Rezepte, Sorten und Anbauwissen werden über Generationen weitergegeben. Mit ihnen geht auch Vielfalt verloren – oder bleibt erhalten.",
+    "saeulen": [
+      "sozial",
+      "oekologisch",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "UN: Ziel 2 im Detail",
+        "url": "https://sdgs.un.org/goals/goal2",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/2/",
+        "text": "Daten zu Ziel 2"
+      },
+      {
+        "titel": "FAO",
+        "url": "https://www.fao.org",
+        "text": "Ernährungs- und Landwirtschaftsorganisation der UN"
+      },
+      {
+        "titel": "Zu gut für die Tonne!",
+        "url": "https://www.zugutfuerdietonne.de",
+        "text": "Bundesinitiative gegen Lebensmittelverschwendung"
+      }
+    ]
+  },
+  {
+    "nr": 3,
+    "kurz": "Gesundheit und Wohlergehen",
+    "kachel": "Gesundheit und\nWohlergehen",
+    "ziel": "Ein gesundes Leben für alle Menschen jeden Alters gewährleisten und ihr Wohlergehen fördern.",
+    "claim": "Gesund sein darf nicht vom Wohnort oder Geldbeutel abhängen.",
+    "einleitung": "Ob ein Kind seinen fünften Geburtstag erlebt, hängt noch immer stark davon ab, wo es geboren wird. Ziel 3 will vermeidbare Todesfälle beenden, große Infektionskrankheiten besiegen und allen Menschen Gesundheitsversorgung ermöglichen. Dazu gehört ausdrücklich auch die psychische Gesundheit.",
+    "worum": [
+      "3.1 – Die Müttersterblichkeit senken.",
+      "3.2 – Vermeidbare Todesfälle bei Neugeborenen und Kindern unter fünf Jahren beenden.",
+      "3.3 – AIDS, Tuberkulose, Malaria und vernachlässigte Tropenkrankheiten beenden.",
+      "3.4 – Vorzeitige Todesfälle durch nicht übertragbare Krankheiten um ein Drittel senken und die psychische Gesundheit fördern.",
+      "3.8 – Gesundheitsversorgung für alle, mit bezahlbaren Medikamenten und Impfstoffen."
+    ],
+    "fakten": [
+      {
+        "text": "1990 starben 12,8 Millionen Kinder vor ihrem fünften Geburtstag, 2024 waren es 4,9 Millionen. Seit 2015 geht es aber langsamer voran.",
+        "quelle": "UNICEF / UN IGME, 2026",
+        "url": "https://www.unicef.de/informieren/aktuelles/blog/-/kindersterblichkeit-weltweit-warum-sterben-kinder/274050"
+      },
+      {
+        "text": "Depressionen, Angststörungen und Verhaltensstörungen gehören weltweit zu den häufigsten Ursachen für Krankheit und Beeinträchtigung bei Jugendlichen.",
+        "quelle": "WHO, 2025",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health"
+      }
+    ],
+    "handeln": [
+      "Achte auf Dich: Schlaf, Bewegung, Pausen vom Bildschirm.",
+      "Sprich über psychische Gesundheit – und hol Dir Hilfe, wenn es Dir nicht gut geht.",
+      "Spende Blut (ab 18) oder lass Dich als Stammzellspender:in registrieren (ab 17).",
+      "Fahr Rad oder geh zu Fuß – gut für Dich und für die Luft."
+    ],
+    "kultur": "Musik, Theater, Tanz und gemeinsames Singen wirken nachweislich auf das Wohlbefinden. Die WHO hat dazu eine eigene Studie zur Rolle der Künste für Gesundheit veröffentlicht.",
+    "saeulen": [
+      "sozial",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "UN: Ziel 3 im Detail",
+        "url": "https://sdgs.un.org/goals/goal3",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/3/",
+        "text": "Daten zu Ziel 3"
+      },
+      {
+        "titel": "Weltgesundheitsorganisation",
+        "url": "https://www.who.int",
+        "text": "WHO – Daten und Berichte"
+      }
+    ]
+  },
+  {
+    "nr": 4,
+    "kurz": "Hochwertige Bildung",
+    "kachel": "Hochwertige\nBildung",
+    "ziel": "Inklusive, gleichberechtigte und hochwertige Bildung gewährleisten und Möglichkeiten lebenslangen Lernens für alle fördern.",
+    "claim": "Bildung ist der Schlüssel – für alle 17 Ziele.",
+    "einleitung": "Wer lesen, rechnen, kritisch denken und mitreden kann, kann sein Leben selbst gestalten. Ziel 4 will gute Bildung für alle, von der Kita bis ins hohe Alter. Hier steckt auch die Bildung für nachhaltige Entwicklung (BNE) selbst drin: Unterziel 4.7 verlangt, dass alle Lernenden das Wissen und die Fähigkeiten für eine nachhaltige Zukunft erwerben.",
+    "worum": [
+      "4.1 – Kostenlose, hochwertige Grund- und weiterführende Schulbildung für alle Mädchen und Jungen.",
+      "4.2 – Zugang zu guter frühkindlicher Bildung.",
+      "4.3 – Bezahlbare Berufs- und Hochschulbildung für alle.",
+      "4.5 – Benachteiligung nach Geschlecht beseitigen, gleicher Zugang auch für Menschen mit Behinderung.",
+      "4.7 – Bildung für nachhaltige Entwicklung: Menschenrechte, Gleichstellung, Kultur des Friedens, Weltbürgerschaft und die Wertschätzung kultureller Vielfalt."
+    ],
+    "fakten": [
+      {
+        "text": "Weltweit gehen 273 Millionen Kinder und Jugendliche nicht zur Schule, etwa jedes sechste Kind. Seit Jahren steigt die Zahl wieder.",
+        "quelle": "UNESCO-Weltbildungsbericht 2026",
+        "url": "https://www.unesco.de/aktuelles/unesco-weltbildungsbericht-bildungsgerechtigkeit-bleibt-zentrale-herausforderung/"
+      },
+      {
+        "text": "Unterziel 4.7 ist das einzige Unterziel, das ausdrücklich den Beitrag der Kultur zu nachhaltiger Entwicklung nennt.",
+        "quelle": "Agenda 2030, 2015",
+        "url": "https://digitallibrary.un.org/record/3923923/files/A_RES_70_1-DE.pdf"
+      }
+    ],
+    "handeln": [
+      "Teile Dein Wissen: Nachhilfe, Lernpatenschaft, Hausaufgabenhilfe.",
+      "Frag nach, ob Deine Schule, Hochschule oder Dein Betrieb BNE umsetzt.",
+      "Bleib neugierig: Podcasts, Bibliotheken, Volkshochschulen.",
+      "Spende gut erhaltene Bücher und Lernmaterialien."
+    ],
+    "kultur": "Kulturelle Bildung – in Museen, Theatern, Bibliotheken, Musikschulen – ist ein eigenständiger Lernort für nachhaltige Entwicklung. Hier wird geübt, Perspektiven zu wechseln und Zukunft zu denken.",
+    "saeulen": [
+      "sozial",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "BNE-Portal",
+        "url": "https://www.bne-portal.de",
+        "text": "Alles zu Bildung für nachhaltige Entwicklung in Deutschland"
+      },
+      {
+        "titel": "Deutsche UNESCO-Kommission",
+        "url": "https://www.unesco.de",
+        "text": "BNE, Kultur und Bildung weltweit"
+      },
+      {
+        "titel": "UN: Ziel 4 im Detail",
+        "url": "https://sdgs.un.org/goals/goal4",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/4/",
+        "text": "Daten zu Ziel 4"
+      }
+    ]
+  },
+  {
+    "nr": 5,
+    "kurz": "Geschlechtergleichheit",
+    "kachel": "Geschlechter-\ngleichheit",
+    "ziel": "Geschlechtergleichstellung erreichen und alle Frauen und Mädchen zur Selbstbestimmung befähigen.",
+    "claim": "Gleiche Rechte, gleiche Chancen, gleiche Stimme.",
+    "einleitung": "Frauen und Mädchen machen die Hälfte der Menschheit aus – und werden in vielen Bereichen noch immer benachteiligt: beim Lohn, in der Politik, bei Gewalt, bei der unbezahlten Sorgearbeit. Ziel 5 will Diskriminierung und Gewalt beenden und gleiche Teilhabe an allen Entscheidungen sichern.",
+    "worum": [
+      "5.1 – Jede Form der Diskriminierung von Frauen und Mädchen beenden.",
+      "5.2 – Alle Formen von Gewalt gegen Frauen und Mädchen beseitigen.",
+      "5.3 – Kinderheirat, Zwangsheirat und Genitalverstümmelung beenden.",
+      "5.4 – Unbezahlte Pflege- und Hausarbeit anerkennen und fair teilen.",
+      "5.5 – Volle und gleichberechtigte Teilhabe an Führungsrollen in Politik, Wirtschaft und Gesellschaft."
+    ],
+    "fakten": [
+      {
+        "text": "Frauen und Mädchen wenden weltweit im Schnitt rund 2,5-mal so viel Zeit für unbezahlte Haus- und Sorgearbeit auf wie Männer.",
+        "quelle": "UN Women / UN DESA, Gender Snapshot 2026",
+        "url": "https://unstats.un.org/sdgs/gender-snapshot/2026/GenderSnapshot2026.pdf"
+      },
+      {
+        "text": "2025 verdienten Frauen in Deutschland pro Stunde im Schnitt 16 Prozent weniger als Männer. Bei vergleichbarer Arbeit und Qualifikation waren es 6 Prozent.",
+        "quelle": "Statistisches Bundesamt, 2025",
+        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/12/PD25_453_621.html"
+      }
+    ],
+    "handeln": [
+      "Achte auf Rollenbilder – in Sprache, Werbung, Games und Social Media.",
+      "Teil Hausarbeit und Care-Arbeit fair auf.",
+      "Misch Dich ein, wenn jemand herabgewürdigt oder belästigt wird.",
+      "Hör Frauen und Mädchen zu – und gib ihnen Raum auf der Bühne."
+    ],
+    "kultur": "Wer steht auf der Bühne, wer führt Regie, wessen Werke hängen im Museum? Auch im Kulturbetrieb ist Gleichstellung noch nicht erreicht.",
+    "saeulen": [
+      "sozial",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "UN Women Deutschland",
+        "url": "https://www.unwomen.de",
+        "text": "Gleichstellung weltweit"
+      },
+      {
+        "titel": "UN: Ziel 5 im Detail",
+        "url": "https://sdgs.un.org/goals/goal5",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/5/",
+        "text": "Daten zu Ziel 5"
+      }
+    ]
+  },
+  {
+    "nr": 6,
+    "kurz": "Sauberes Wasser und Sanitäreinrichtungen",
+    "kachel": "Sauberes Wasser\nund Sanitär-\neinrichtungen",
+    "ziel": "Verfügbarkeit und nachhaltige Bewirtschaftung von Wasser und Sanitärversorgung für alle gewährleisten.",
+    "claim": "Wasser ist Leben. Für alle.",
+    "einleitung": "Den Hahn aufdrehen und sauberes Wasser trinken – für Milliarden Menschen ist das nicht selbstverständlich. Ziel 6 will sicheres Trinkwasser, Toiletten und Hygiene für alle und einen schonenden Umgang mit Flüssen, Seen und Grundwasser.",
+    "worum": [
+      "6.1 – Sicheres und bezahlbares Trinkwasser für alle.",
+      "6.2 – Sanitärversorgung und Hygiene für alle. Die Bedürfnisse von Frauen und Mädchen zählen dabei besonders.",
+      "6.3 – Wasserqualität verbessern, den Anteil von ungeklärtem Abwasser halbieren.",
+      "6.4 – Wasser effizienter nutzen und Wasserknappheit begegnen.",
+      "6.6 – Flüsse, Seen, Feuchtgebiete, Wälder und andere Ökosysteme rund ums Wasser schützen und wiederherstellen. Das sollte bis 2020 gelingen und wurde verfehlt."
+    ],
+    "fakten": [
+      {
+        "text": "2,1 Milliarden Menschen haben kein sicheres Trinkwasser, 3,4 Milliarden keine sichere Sanitärversorgung.",
+        "quelle": "WHO / UNICEF, 2025",
+        "url": "https://www.bmz.de/de/themen/wasser"
+      },
+      {
+        "text": "Für ein einziges Baumwoll-T-Shirt braucht es schätzungsweise 2.700 Liter Wasser. Wie viel genau, hängt vom Anbau ab. Das nennt man „virtuelles Wasser“.",
+        "quelle": "Europäisches Parlament, 2025",
+        "url": "https://www.europarl.europa.eu/topics/de/article/20201208STO93327/fast-fashion-eu-gesetze-fur-einen-nachhaltigeren-textilkonsum"
+      }
+    ],
+    "handeln": [
+      "Trink Leitungswasser statt Wasser aus Plastikflaschen.",
+      "Kauf weniger, aber langlebige Kleidung – Mode verbraucht viel Wasser.",
+      "Kipp keine Medikamente, Öle oder Chemikalien in den Abfluss.",
+      "Mach beim Bachpaten-Projekt oder einer Gewässer-Aufräumaktion mit."
+    ],
+    "kultur": "Brunnen, Bäder und Wasserrituale prägen Städte und Religionen seit Jahrtausenden. Viele Welterbestätten zeigen, wie Menschen klug mit knappem Wasser umgegangen sind.",
+    "saeulen": [
+      "oekologisch",
+      "sozial"
+    ],
+    "links": [
+      {
+        "titel": "UN-Water",
+        "url": "https://www.unwater.org",
+        "text": "Alles zu Wasser in der UN (Englisch)"
+      },
+      {
+        "titel": "UN: Ziel 6 im Detail",
+        "url": "https://sdgs.un.org/goals/goal6",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/6/",
+        "text": "Daten zu Ziel 6"
+      }
+    ]
+  },
+  {
+    "nr": 7,
+    "kurz": "Bezahlbare und saubere Energie",
+    "kachel": "Bezahlbare und\nsaubere Energie",
+    "ziel": "Zugang zu bezahlbarer, verlässlicher, nachhaltiger und moderner Energie für alle sichern.",
+    "claim": "Strom für alle – aus Sonne, Wind und Wasser.",
+    "einleitung": "Ohne Energie kein Licht zum Lernen, keine Kühlung für Impfstoffe, kein Internet. Gleichzeitig ist die Verbrennung von Kohle, Öl und Gas die Hauptursache der Klimakrise. Ziel 7 will beides lösen: Energie für alle, und zwar sauber.",
+    "worum": [
+      "7.1 – Alle Menschen haben Zugang zu bezahlbarer, verlässlicher und moderner Energie.",
+      "7.2 – Der Anteil erneuerbarer Energie steigt deutlich.",
+      "7.3 – Die Energieeffizienz verbessert sich doppelt so schnell wie bisher.",
+      "7.a – Internationale Zusammenarbeit bei Forschung und sauberer Technik."
+    ],
+    "fakten": [
+      {
+        "text": "2024 lebten 655 Millionen Menschen ohne Strom, die meisten davon in Afrika südlich der Sahara.",
+        "quelle": "Tracking SDG 7, 2026",
+        "url": "https://www.iea.org/news/655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target"
+      },
+      {
+        "text": "In Deutschland deckten erneuerbare Energien 2025 rund 55 Prozent des Stromverbrauchs. Bei der Wärme waren es nur 19 Prozent, im Verkehr 8 Prozent.",
+        "quelle": "Umweltbundesamt, 2026",
+        "url": "https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/erneuerbare-energien-in-zahlen"
+      }
+    ],
+    "handeln": [
+      "Wechsel (oder überzeug Deine Familie) zu echtem Ökostrom.",
+      "Geräte ganz ausschalten statt Stand-by.",
+      "Mach mit bei einem Balkonkraftwerk oder einer Energiegenossenschaft.",
+      "Frag in Schule, Verein oder Betrieb nach einer Solaranlage auf dem Dach."
+    ],
+    "kultur": "Energiewende verändert Landschaften – Windräder, Solarfelder, Stromtrassen. Wie wir darüber reden und sie gestalten, ist auch eine kulturelle Frage.",
+    "saeulen": [
+      "oekologisch",
+      "oekonomisch"
+    ],
+    "links": [
+      {
+        "titel": "UN: Ziel 7 im Detail",
+        "url": "https://sdgs.un.org/goals/goal7",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/7/",
+        "text": "Daten zu Ziel 7"
+      },
+      {
+        "titel": "IRENA",
+        "url": "https://www.irena.org",
+        "text": "Internationale Agentur für Erneuerbare Energien (Englisch)"
+      }
+    ]
+  },
+  {
+    "nr": 8,
+    "kurz": "Menschenwürdige Arbeit und Wirtschaftswachstum",
+    "kachel": "Menschenwürdige\nArbeit und\nWirtschafts-\nwachstum",
+    "ziel": "Dauerhaftes, breitenwirksames und nachhaltiges Wirtschaftswachstum, produktive Vollbeschäftigung und menschenwürdige Arbeit für alle fördern.",
+    "claim": "Gute Arbeit, faire Löhne – ohne den Planeten zu verbrauchen.",
+    "einleitung": "Arbeit soll ein gutes Leben ermöglichen: sicher, fair bezahlt, ohne Ausbeutung. Ziel 8 will Wachstum dort, wo es gebraucht wird, und zugleich den Ressourcenverbrauch vom Wohlstand entkoppeln. Kinderarbeit, Zwangsarbeit und moderne Sklaverei sollen enden.",
+    "worum": [
+      "8.4 – Wirtschaftswachstum von Umweltzerstörung entkoppeln.",
+      "8.5 – Menschenwürdige Arbeit für alle und gleicher Lohn für gleichwertige Arbeit.",
+      "8.6 – Deutlich weniger junge Menschen ohne Job, Ausbildung oder Schule. Das sollte bis 2020 gelingen und wurde verfehlt.",
+      "8.7 – Zwangsarbeit, Menschenhandel und Kinderarbeit beenden. Die Frist für Kinderarbeit war 2025 und wurde verfehlt.",
+      "8.9 – Nachhaltigen Tourismus fördern, der Arbeitsplätze schafft und lokale Kultur stärkt."
+    ],
+    "fakten": [
+      {
+        "text": "Rund 138 Millionen Kinder sind von Kinderarbeit betroffen, 54 Millionen davon unter gefährlichen Bedingungen. Das Ziel, Kinderarbeit bis 2025 zu beenden, wurde verfehlt.",
+        "quelle": "ILO / UNICEF, 2025",
+        "url": "https://www.unicef.de/informieren/aktuelles/blog/-/kinderarbeit-fragen-und-antworten/275272"
+      }
+    ],
+    "handeln": [
+      "Achte auf Siegel wie Fairtrade oder GOTS – und frag bei Marken nach Lieferketten.",
+      "Kenne Deine Rechte im Minijob, Praktikum oder in der Ausbildung.",
+      "Kauf seltener neu: Second-Hand, Reparieren, Tauschen.",
+      "Unterstütze lokale Läden und Handwerk."
+    ],
+    "kultur": "Die Kultur- und Kreativwirtschaft ist ein großer Arbeitgeber – mit vielen prekären Jobs. Faire Honorare für Künstlerinnen und Künstler gehören zu menschenwürdiger Arbeit dazu.",
+    "saeulen": [
+      "oekonomisch",
+      "sozial",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "Internationale Arbeitsorganisation",
+        "url": "https://www.ilo.org",
+        "text": "ILO – Arbeitsrechte weltweit (Englisch)"
+      },
+      {
+        "titel": "UN: Ziel 8 im Detail",
+        "url": "https://sdgs.un.org/goals/goal8",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/8/",
+        "text": "Daten zu Ziel 8"
+      },
+      {
+        "titel": "Fairtrade Deutschland",
+        "url": "https://www.fairtrade-deutschland.de",
+        "text": "Fairer Handel erklärt"
+      }
+    ]
+  },
+  {
+    "nr": 9,
+    "kurz": "Industrie, Innovation und Infrastruktur",
+    "kachel": "Industrie,\nInnovation und\nInfrastruktur",
+    "ziel": "Eine widerstandsfähige Infrastruktur aufbauen, breitenwirksame und nachhaltige Industrialisierung fördern und Innovationen unterstützen.",
+    "claim": "Neue Ideen bauen die Welt von morgen.",
+    "einleitung": "Straßen, Bahnen, Internet, Kläranlagen, Fabriken: Ohne Infrastruktur funktioniert keine Gesellschaft. Ziel 9 will sie so bauen, dass sie Krisen standhält, sauber produziert und allen zugutekommt – auch den Ländern, die bisher abgehängt sind.",
+    "worum": [
+      "9.1 – Hochwertige, verlässliche und widerstandsfähige Infrastruktur für alle.",
+      "9.2 – Nachhaltige Industrialisierung, die Arbeitsplätze schafft.",
+      "9.4 – Industrie modernisieren und auf saubere Technologien umstellen.",
+      "9.5 – Forschung und Innovation stärken.",
+      "9.c – Bezahlbarer Internetzugang, besonders in den ärmsten Ländern. Das sollte bis 2020 gelingen und wurde verfehlt."
+    ],
+    "fakten": [
+      {
+        "text": "2026 sind rund 2 Milliarden Menschen noch offline. Das ist etwa ein Viertel der Weltbevölkerung.",
+        "quelle": "ITU, 2026",
+        "url": "https://www.itu.int/en/mediacentre/Pages/PR-2026-11-03-Facts-and-Figures.aspx"
+      }
+    ],
+    "handeln": [
+      "Nutz Geräte lange und lass sie reparieren statt neu zu kaufen.",
+      "Gib alte Handys zurück – sie enthalten wertvolle Rohstoffe.",
+      "Mach bei einem Hackathon, Jugend forscht oder einem Maker-Space mit.",
+      "Denk mit: Wie könnte Deine Stadt klimafreundlicher gebaut werden?"
+    ],
+    "kultur": "Auch Ideen brauchen Orte: Bibliotheken, Kulturzentren und offene Werkstätten sind soziale Infrastruktur, in der Innovation entsteht.",
+    "saeulen": [
+      "oekonomisch",
+      "oekologisch"
+    ],
+    "links": [
+      {
+        "titel": "UN: Ziel 9 im Detail",
+        "url": "https://sdgs.un.org/goals/goal9",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/9/",
+        "text": "Daten zu Ziel 9"
+      },
+      {
+        "titel": "Jugend forscht",
+        "url": "https://www.jugend-forscht.de",
+        "text": "Wettbewerb für junge Forschende"
+      }
+    ]
+  },
+  {
+    "nr": 10,
+    "kurz": "Weniger Ungleichheiten",
+    "kachel": "Weniger\nUngleichheiten",
+    "ziel": "Ungleichheit in und zwischen Ländern verringern.",
+    "claim": "Alle gehören dazu.",
+    "einleitung": "Ungleichheit gibt es zwischen reichen und armen Ländern, aber auch mitten in unserer Gesellschaft: beim Einkommen, bei Bildungschancen, beim Zugang zu Macht. Ziel 10 will, dass alle Menschen teilhaben können – unabhängig von Alter, Geschlecht, Behinderung, Herkunft oder Religion.",
+    "worum": [
+      "10.1 – Die Einkommen der ärmsten 40 Prozent wachsen schneller als der Durchschnitt.",
+      "10.2 – Selbstbestimmung und Inklusion aller Menschen.",
+      "10.3 – Chancengleichheit sichern, diskriminierende Gesetze abschaffen.",
+      "10.7 – Geordnete, sichere und reguläre Migration ermöglichen.",
+      "10.c – Die Gebühren für Geldüberweisungen von Migrantinnen und Migranten in ihre Heimat senken."
+    ],
+    "fakten": [
+      {
+        "text": "Ende 2025 waren weltweit 117,8 Millionen Menschen auf der Flucht, mehr als die Hälfte davon im eigenen Land. Das waren etwas weniger als im Jahr davor.",
+        "quelle": "UNHCR, 2026",
+        "url": "https://www.uno-fluechtlingshilfe.de/informieren/fluechtlingszahlen"
+      }
+    ],
+    "handeln": [
+      "Hinterfrage Vorurteile – auch Deine eigenen.",
+      "Setz Dich für Barrierefreiheit ein, online und offline.",
+      "Engagier Dich in Projekten mit Geflüchteten oder in inklusiven Vereinen.",
+      "Wähl, sobald Du darfst – und geh zu Jugendparlamenten und Beteiligungsformaten."
+    ],
+    "kultur": "Kultur kann Brücken bauen: Gemeinsame Projekte von Menschen mit unterschiedlicher Herkunft schaffen Begegnung, wo sonst Grenzen wären.",
+    "saeulen": [
+      "sozial",
+      "oekonomisch",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "UN: Ziel 10 im Detail",
+        "url": "https://sdgs.un.org/goals/goal10",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/10/",
+        "text": "Daten zu Ziel 10"
+      },
+      {
+        "titel": "UNO-Flüchtlingshilfe",
+        "url": "https://www.uno-fluechtlingshilfe.de",
+        "text": "Deutscher Partner des UNHCR"
+      }
+    ]
+  },
+  {
+    "nr": 11,
+    "kurz": "Nachhaltige Städte und Gemeinden",
+    "kachel": "Nachhaltige\nStädte und\nGemeinden",
+    "ziel": "Städte und Siedlungen inklusiv, sicher, widerstandsfähig und nachhaltig gestalten.",
+    "claim": "Orte, an denen alle gut leben können.",
+    "einleitung": "Mehr als die Hälfte der Menschheit lebt in Städten, bis 2050 werden es voraussichtlich etwa zwei Drittel sein. Wie wir wohnen, uns fortbewegen und öffentliche Plätze nutzen, entscheidet über Klima, Gesundheit und Zusammenhalt. Ziel 11 nennt auch ausdrücklich den Schutz des Kultur- und Naturerbes.",
+    "worum": [
+      "11.1 – Angemessener, sicherer und bezahlbarer Wohnraum für alle.",
+      "11.2 – Sichere, bezahlbare und nachhaltige Verkehrssysteme, vor allem Bus und Bahn.",
+      "11.3 – Stadtplanung mit Beteiligung der Menschen, die dort leben.",
+      "11.4 – Das Kultur- und Naturerbe der Welt schützen.",
+      "11.7 – Sichere und zugängliche Grünflächen und öffentliche Räume für alle."
+    ],
+    "fakten": [
+      {
+        "text": "58 Prozent aller Menschen lebten 2025 in Städten. 2050 werden es voraussichtlich 67 Prozent sein. Gezählt wird, was jedes Land selbst als Stadt einstuft.",
+        "quelle": "UN DESA / Destatis, 2025",
+        "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Internationales/Thema/bevoelkerung-arbeit-soziales/bevoelkerung/Stadtbevoelkerung.html"
+      }
+    ],
+    "handeln": [
+      "Nutz Rad, Bus, Bahn und Deine Füße.",
+      "Mach mit bei Bürgerbeteiligung, Jugendrat oder Stadtteilprojekten.",
+      "Pflanz mit: Urban Gardening, Baumpatenschaften, Blühstreifen.",
+      "Entdeck das Kulturerbe Deiner Stadt – und erzähl anderen davon."
+    ],
+    "kultur": "Unterziel 11.4 nennt als einziges ausdrücklich das Kultur- und Naturerbe. Denkmäler, Altstädte, Theater, Museen und lebendige Traditionen machen Orte unverwechselbar und stiften Identität.",
+    "saeulen": [
+      "sozial",
+      "oekologisch",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "UN-Habitat",
+        "url": "https://unhabitat.org",
+        "text": "UN-Programm für Städte (Englisch)"
+      },
+      {
+        "titel": "Portal für nachhaltige Kommunen",
+        "url": "https://nachhaltigekommunen.de",
+        "text": "Wie nachhaltig ist Deine Stadt oder Gemeinde?"
+      },
+      {
+        "titel": "UN: Ziel 11 im Detail",
+        "url": "https://sdgs.un.org/goals/goal11",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Welterbe in Deutschland",
+        "url": "https://www.unesco.de/orte/welterbe/",
+        "text": "Deutsche UNESCO-Kommission"
+      }
+    ]
+  },
+  {
+    "nr": 12,
+    "kurz": "Nachhaltiger Konsum und Produktion",
+    "kachel": "Nachhaltiger\nKonsum und\nProduktion",
+    "ziel": "Nachhaltige Konsum- und Produktionsmuster sicherstellen.",
+    "claim": "Weniger kaufen, länger nutzen, besser machen.",
+    "einleitung": "Wir verbrauchen mehr Natur, als die Erde erneuern kann. Ziel 12 fragt: Wie wird produziert, wie viel brauchen wir wirklich, und was passiert mit dem Müll? Es richtet sich an Unternehmen und Politik – aber auch an jede und jeden beim Einkaufen.",
+    "worum": [
+      "12.2 – Natürliche Ressourcen nachhaltig und effizient nutzen.",
+      "12.3 – Die Lebensmittelverschwendung pro Kopf halbieren, im Handel und bei uns zu Hause.",
+      "12.5 – Abfall durch Vermeiden, Wiederverwenden und Recyceln deutlich verringern.",
+      "12.8 – Alle Menschen haben das Wissen für eine nachhaltige Lebensweise.",
+      "12.b – Beobachten, wie nachhaltiger Tourismus wirkt, der Arbeitsplätze schafft und lokale Kultur und Produkte fördert."
+    ],
+    "fakten": [
+      {
+        "text": "Würden alle Menschen so leben wie wir in Deutschland, bräuchte die Menschheit rechnerisch 2,8 Erden.",
+        "quelle": "Global Footprint Network, 2026",
+        "url": "https://overshoot.footprintnetwork.org/newsroom/country-overshoot-days/"
+      },
+      {
+        "text": "Der deutsche Erdüberlastungstag war 2026 am 10. Mai. Ab dann leben wir rechnerisch auf Pump.",
+        "quelle": "Global Footprint Network, 2026",
+        "url": "https://overshoot.footprintnetwork.org/newsroom/country-overshoot-days/"
+      }
+    ],
+    "handeln": [
+      "Frag Dich vor jedem Kauf: Brauch ich das wirklich?",
+      "Leihen, tauschen, reparieren – Repair-Cafés gibt es in vielen Orten.",
+      "Berechne Deinen ökologischen Fußabdruck.",
+      "Vermeide Einwegplastik und trenne Müll richtig."
+    ],
+    "kultur": "Konsum ist auch Lebensstil und Statussymbol. Ein Wandel braucht neue Geschichten davon, was ein gutes Leben ausmacht – und dafür sind Kunst und Kultur Expertinnen.",
+    "saeulen": [
+      "oekologisch",
+      "oekonomisch",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "Footprint-Rechner",
+        "url": "https://www.footprintcalculator.org",
+        "text": "Wie viele Erden brauchst Du? (mehrsprachig)"
+      },
+      {
+        "titel": "CO₂-Rechner des Umweltbundesamts",
+        "url": "https://uba.co2-rechner.de",
+        "text": "Deine persönliche CO₂-Bilanz"
+      },
+      {
+        "titel": "Earth Overshoot Day",
+        "url": "https://overshoot.footprintnetwork.org",
+        "text": "Der Erdüberlastungstag (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/12/",
+        "text": "Daten zu Ziel 12"
+      }
+    ]
+  },
+  {
+    "nr": 13,
+    "kurz": "Maßnahmen zum Klimaschutz",
+    "kachel": "Maßnahmen zum\nKlimaschutz",
+    "ziel": "Umgehend Maßnahmen zur Bekämpfung des Klimawandels und seiner Auswirkungen ergreifen.",
+    "claim": "Jedes Zehntelgrad zählt.",
+    "einleitung": "Die Erde ist schon deutlich wärmer als vor der Industrialisierung. Hitzewellen, Dürren, Starkregen und steigende Meere treffen arme Menschen oft besonders hart. Ziel 13 verlangt schnellen Klimaschutz und gleichzeitig Anpassung an die Folgen. Und: Es nennt Bildung als Teil der Lösung (Unterziel 13.3).",
+    "worum": [
+      "13.1 – Widerstandskraft gegen Klimagefahren und Naturkatastrophen stärken.",
+      "13.2 – Klimaschutz in Politik, Strategien und Planung verankern.",
+      "13.3 – Bildung und Bewusstsein für Klimaschutz und Anpassung verbessern.",
+      "13.a – Klimageld für Entwicklungsländer: ab 2020 jedes Jahr 100 Milliarden Dollar (erst 2022 erreicht)."
+    ],
+    "fakten": [
+      {
+        "text": "2024 war wahrscheinlich das erste Kalenderjahr, das mehr als 1,5 °C wärmer war als die Zeit vor der Industrialisierung. Das Pariser Ziel meint aber den Durchschnitt über viele Jahre.",
+        "quelle": "WMO, 2025",
+        "url": "https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level"
+      },
+      {
+        "text": "Im Pariser Abkommen von 2015 haben sich fast alle Staaten das Ziel gesetzt, die Erwärmung deutlich unter 2 °C zu halten, möglichst bei 1,5 °C. Die USA sind im Januar 2026 ausgetreten.",
+        "quelle": "Umweltbundesamt, 2026",
+        "url": "https://www.umweltbundesamt.de/themen/klima-energie/internationale-klimapolitik/uebereinkommen-von-paris"
+      }
+    ],
+    "handeln": [
+      "Bahn statt Flug, Rad statt Auto – Mobilität ist ein großer Hebel.",
+      "Iss weniger Fleisch und Milchprodukte.",
+      "Rede über Klima: in der Familie, im Freundeskreis, im Verein.",
+      "Mach politisch Druck: Demos, Petitionen, Gespräche mit Abgeordneten."
+    ],
+    "kultur": "Klimawandel ist schwer vorstellbar. Kunst, Literatur, Film und Theater machen ihn erfahrbar und helfen, neue Bilder einer klimagerechten Zukunft zu entwerfen.",
+    "saeulen": [
+      "oekologisch",
+      "sozial",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "Deutsche IPCC-Koordinierungsstelle",
+        "url": "https://www.de-ipcc.de",
+        "text": "Die Berichte des Weltklimarats auf Deutsch"
+      },
+      {
+        "titel": "klimafakten.de",
+        "url": "https://www.klimafakten.de",
+        "text": "Fakten gegen Mythen"
+      },
+      {
+        "titel": "UN: Ziel 13 im Detail",
+        "url": "https://sdgs.un.org/goals/goal13",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/13/",
+        "text": "Daten zu Ziel 13"
+      }
+    ]
+  },
+  {
+    "nr": 14,
+    "kurz": "Leben unter Wasser",
+    "kachel": "Leben unter\nWasser",
+    "ziel": "Ozeane, Meere und Meeresressourcen im Sinne nachhaltiger Entwicklung erhalten und nachhaltig nutzen.",
+    "claim": "Das Meer ist unser Klimaschützer. Schützen wir es zurück.",
+    "einleitung": "Die Ozeane bedecken über zwei Drittel der Erde, erzeugen Sauerstoff, liefern Nahrung und bremsen die Klimakrise. Doch sie sind vielerorts überfischt und vermüllt und werden saurer und wärmer. Ziel 14 will die Meere sauber halten und nachhaltig nutzen.",
+    "worum": [
+      "14.1 – Meeresverschmutzung deutlich verringern, besonders durch Müll und Nährstoffe vom Land (Frist war 2025).",
+      "14.2 – Meeres- und Küstenökosysteme schützen und wiederherstellen (Frist war 2020).",
+      "14.3 – Die Versauerung der Ozeane eindämmen.",
+      "14.4 – Überfischung und illegale Fischerei bis 2020 beenden (nicht erreicht).",
+      "14.5 – Mindestens 10 Prozent der Küsten- und Meeresgebiete bis 2020 schützen (erst 2026 erreicht)."
+    ],
+    "fakten": [
+      {
+        "text": "Die Ozeane haben seit den 1980er Jahren 20 bis 30 Prozent des CO₂ aufgenommen, das Menschen ausgestoßen haben.",
+        "quelle": "IPCC, 2019",
+        "url": "https://www.ipcc.ch/site/assets/uploads/sites/3/2021/12/SROCC-SPM_de_barrierefrei.pdf"
+      },
+      {
+        "text": "Mehr als ein Drittel der untersuchten Fischbestände im Meer gilt als überfischt.",
+        "quelle": "FAO, 2026",
+        "url": "https://openknowledge.fao.org/server/api/core/bitstreams/09d03e2f-7097-4d59-bf94-db65e95f44fd/content/sofia-2026/the-status-fishery-resources.html"
+      }
+    ],
+    "handeln": [
+      "Iss Fisch selten und achte auf Einkaufsratgeber.",
+      "Vermeide Mikroplastik – in Kosmetik und durch weniger Kunstfaser-Kleidung.",
+      "Mach bei einem Cleanup am Fluss, See oder Strand mit.",
+      "Lass keinen Müll in der Natur – Flüsse und Hochwasser können ihn bis ins Meer tragen."
+    ],
+    "kultur": "Seefahrt, Fischerei und Küstenkulturen haben eigene Sprachen, Lieder und Feste hervorgebracht – ein Erbe, das mit den Meeren verbunden ist.",
+    "saeulen": [
+      "oekologisch",
+      "oekonomisch"
+    ],
+    "links": [
+      {
+        "titel": "UN-Ozeandekade",
+        "url": "https://oceandecade.org",
+        "text": "Meeresforschung für nachhaltige Entwicklung (Englisch)"
+      },
+      {
+        "titel": "UN: Ziel 14 im Detail",
+        "url": "https://sdgs.un.org/goals/goal14",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/14/",
+        "text": "Daten zu Ziel 14"
+      }
+    ]
+  },
+  {
+    "nr": 15,
+    "kurz": "Leben an Land",
+    "ziel": "Landökosysteme schützen, wiederherstellen und ihre nachhaltige Nutzung fördern, Wälder nachhaltig bewirtschaften, Wüstenbildung bekämpfen, Bodendegradation beenden und umkehren und dem Verlust der biologischen Vielfalt ein Ende setzen.",
+    "claim": "Wälder, Wiesen, Wildbienen – alles hängt zusammen.",
+    "einleitung": "Wälder, Böden und Artenvielfalt sind unsere Lebensgrundlage: Sie liefern Nahrung, Wasser, Medizin und saubere Luft. Doch Arten sterben heute viel schneller aus als natürlich. Ziel 15 will Ökosysteme schützen, wiederherstellen und klug nutzen.",
+    "worum": [
+      "15.1 – Land- und Süßwasser-Ökosysteme erhalten und wiederherstellen (Frist war 2020).",
+      "15.2 – Entwaldung bis 2020 stoppen und deutlich mehr aufforsten (nicht erreicht).",
+      "15.3 – Wüstenbildung bekämpfen und geschädigte Böden sanieren.",
+      "15.5 – Den Verlust der biologischen Vielfalt beenden und bedrohte Arten bis 2020 schützen (nicht erreicht).",
+      "15.7 – Wilderei und den Handel mit geschützten Arten beenden."
+    ],
+    "fakten": [
+      {
+        "text": "Rund eine Million Tier- und Pflanzenarten sind vom Aussterben bedroht.",
+        "quelle": "Weltbiodiversitätsrat IPBES, 2019",
+        "url": "https://www.natur.sachsen.de/download/IPBES_Report_2019.pdf"
+      },
+      {
+        "text": "Wälder bedecken etwa ein Drittel der Landfläche der Erde.",
+        "quelle": "FAO, 2025",
+        "url": "https://www.fao.org/newsroom/detail/global-deforestation-slows--but-forests-remain-under-pressure--fao-report-shows/en"
+      }
+    ],
+    "handeln": [
+      "Mach Balkon oder Garten insektenfreundlich – heimische Blumen statt Rasen.",
+      "Kauf Holz und Papier mit FSC- oder Blauer-Engel-Siegel.",
+      "Bleib auf den Wegen und nimm Deinen Müll wieder mit.",
+      "Lern Arten kennen: Apps zur Pflanzen- und Vogelbestimmung machen Spaß."
+    ],
+    "kultur": "Kulturlandschaften wie Streuobstwiesen, Heiden oder Weinberge sind von Menschen geprägt – und oft besonders artenreich, wenn sie schonend bewirtschaftet werden. Natur- und Kulturschutz gehören zusammen.",
+    "saeulen": [
+      "oekologisch",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "Bundesamt für Naturschutz",
+        "url": "https://www.bfn.de",
+        "text": "Artenvielfalt in Deutschland"
+      },
+      {
+        "titel": "UN: Ziel 15 im Detail",
+        "url": "https://sdgs.un.org/goals/goal15",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/15/",
+        "text": "Daten zu Ziel 15"
+      }
+    ]
+  },
+  {
+    "nr": 16,
+    "kurz": "Frieden, Gerechtigkeit und starke Institutionen",
+    "kachel": "Frieden, Gerech-\ntigkeit und starke\nInstitutionen",
+    "ziel": "Friedliche und inklusive Gesellschaften für eine nachhaltige Entwicklung fördern, allen Menschen Zugang zur Justiz ermöglichen und leistungsfähige, rechenschaftspflichtige und inklusive Institutionen auf allen Ebenen aufbauen.",
+    "claim": "Ohne Frieden keine Zukunft.",
+    "einleitung": "Krieg, Gewalt und Korruption zerstören in kurzer Zeit, was über Jahrzehnte aufgebaut wurde. Ziel 16 will Gewalt verringern, den Rechtsstaat stärken und Institutionen, denen Menschen vertrauen können – weil sie transparent sind und alle mitentscheiden lassen.",
+    "worum": [
+      "16.1 – Alle Formen von Gewalt deutlich verringern.",
+      "16.2 – Missbrauch, Ausbeutung und Gewalt gegen Kinder beenden.",
+      "16.3 – Rechtsstaatlichkeit und gleicher Zugang zur Justiz.",
+      "16.5 – Korruption und Bestechung deutlich reduzieren.",
+      "16.7 – Entscheidungen, an denen alle beteiligt sind.",
+      "16.10 – Öffentlicher Zugang zu Informationen und Schutz der Grundfreiheiten."
+    ],
+    "fakten": [
+      {
+        "text": "Rund 150 Millionen Kinder unter fünf Jahren sind nirgends offiziell registriert, etwa zwei von zehn. Ohne Geburtsurkunde fehlt oft der Zugang zu Arzt, Impfung und Schule.",
+        "quelle": "UNICEF, 2024",
+        "url": "https://www.unicef.org/press-releases/birth-registration-steadily-increases-worldwide-150-million-children-still-invisible"
+      }
+    ],
+    "handeln": [
+      "Informier Dich aus verlässlichen Quellen und prüf, bevor Du teilst.",
+      "Lern, Konflikte ohne Gewalt zu lösen – Streitschlichtung ist erlernbar.",
+      "Bring Dich ein: Schülervertretung, Jugendparlament, Vereinsvorstand.",
+      "Stell Dich gegen Hass im Netz und melde ihn."
+    ],
+    "kultur": "Kunst- und Meinungsfreiheit sind ein Gradmesser für freie Gesellschaften. Und Kultur hilft nach Konflikten bei der Versöhnung und Erinnerung.",
+    "saeulen": [
+      "sozial",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "Transparency International Deutschland",
+        "url": "https://www.transparency.de",
+        "text": "Gegen Korruption"
+      },
+      {
+        "titel": "Bundeszentrale für politische Bildung",
+        "url": "https://www.bpb.de",
+        "text": "Demokratie, Frieden, Konflikte verstehen"
+      },
+      {
+        "titel": "UN: Ziel 16 im Detail",
+        "url": "https://sdgs.un.org/goals/goal16",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      },
+      {
+        "titel": "Wo steht Deutschland?",
+        "url": "https://sdg-indikatoren.de/16/",
+        "text": "Daten zu Ziel 16"
+      }
+    ]
+  },
+  {
+    "nr": 17,
+    "kurz": "Partnerschaften zur Erreichung der Ziele",
+    "kachel": "Partnerschaften\nzur Erreichung\nder Ziele",
+    "ziel": "Umsetzungsmittel stärken und die Globale Partnerschaft für nachhaltige Entwicklung mit neuem Leben erfüllen.",
+    "claim": "Allein schafft das niemand.",
+    "einleitung": "Keines der 16 anderen Ziele lässt sich allein erreichen – nicht von einem Land, nicht von einer Organisation. Ziel 17 sorgt für das Werkzeug: Geld, Wissen, Technik, fairer Handel, gute Daten und Partnerschaften zwischen Staaten, Wirtschaft und Zivilgesellschaft. Auch Wissenschaft und Kultur können mitmachen.",
+    "worum": [
+      "17.2 – Industrieländer halten ihre Zusagen ein. Viele haben 0,7 Prozent ihres Bruttonationaleinkommens für Entwicklungszusammenarbeit versprochen, nur wenige schaffen es.",
+      "17.6 – Wissen und Technologie international teilen.",
+      "17.11 – Die Exporte der Entwicklungsländer deutlich steigern. Der Anteil der ärmsten Länder sollte sich bis 2020 verdoppeln (nicht erreicht).",
+      "17.17 – Partnerschaften zwischen Staat, Wirtschaft und Zivilgesellschaft fördern.",
+      "17.18 – Bessere Daten, um Fortschritt messen zu können."
+    ],
+    "fakten": [
+      {
+        "text": "Die Agenda 2030 wurde 2015 von allen 193 UN-Mitgliedsstaaten beschlossen und gilt für alle Länder – nicht nur für den Globalen Süden.",
+        "quelle": "Vereinte Nationen (UNRIC), 2026",
+        "url": "https://unric.org/de/17ziele/"
+      }
+    ],
+    "handeln": [
+      "Vernetz Dich: Viele Gruppen in Deiner Nähe arbeiten schon an den Zielen.",
+      "Mach mit bei einer Schul- oder Städtepartnerschaft.",
+      "Schau Dir Freiwilligendienste wie weltwärts oder den Internationalen Jugendfreiwilligendienst an.",
+      "Erzähl anderen von den 17 Zielen – zum Beispiel mit dieser App."
+    ],
+    "kultur": "Kulturaustausch, Städtepartnerschaften und internationale Festivals sind gelebte Partnerschaft. Sie schaffen Vertrauen, ohne das keine Zusammenarbeit funktioniert.",
+    "saeulen": [
+      "oekonomisch",
+      "sozial",
+      "kulturell"
+    ],
+    "links": [
+      {
+        "titel": "Engagement Global",
+        "url": "https://www.engagement-global.de",
+        "text": "Service für Entwicklungsinitiativen"
+      },
+      {
+        "titel": "17 Ziele",
+        "url": "https://17ziele.de",
+        "text": "Die Kampagne zu den SDGs in Deutschland"
+      },
+      {
+        "titel": "weltwärts",
+        "url": "https://www.weltwaerts.de",
+        "text": "Entwicklungspolitischer Freiwilligendienst"
+      },
+      {
+        "titel": "UN: Ziel 17 im Detail",
+        "url": "https://sdgs.un.org/goals/goal17",
+        "text": "Unterziele und Fortschritt (Englisch)"
+      }
+    ]
+  }
+]

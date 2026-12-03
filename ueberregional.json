@@ -1,0 +1,529 @@
+{
+ "stand": "03.12.2026",
+ "bundesweit": [
+  {
+   "name": "Tafel Jugend",
+   "text": "Hier kannst Du Dich bei einer Tafel in Deiner Nähe engagieren, Lebensmittel retten und an Menschen mit wenig Geld weitergeben. Das bundesweite Netzwerk ist für junge Tafel-Aktive bis einschließlich 35 Jahre da.",
+   "sdgs": [
+    1,
+    2,
+    12
+   ],
+   "ort": "Berlin",
+   "url": "https://tafel-jugend.de/"
+  },
+  {
+   "name": "Off Road Kids Stiftung",
+   "text": "Wenn Du unter 27 bist und kein sicheres Zuhause hast oder es zu verlieren drohst, beraten Dich Streetworker kostenfrei. Das geht überall in Deutschland.",
+   "sdgs": [
+    1
+   ],
+   "ort": "Bad Dürrheim",
+   "url": "https://offroadkids.de/hilfe-beratung/fuer-junge-menschen-in-not"
+  },
+  {
+   "name": "foodsharing e. V.",
+   "text": "Du kannst überschüssige Lebensmittel teilen oder bei Betrieben retten. Auf der Karte findest Du Fairteiler, Essenskörbe und den Bezirk in Deiner Umgebung.",
+   "sdgs": [
+    2,
+    12
+   ],
+   "ort": "Köln",
+   "url": "https://foodsharing.de/"
+  },
+  {
+   "name": "Nummer gegen Kummer e. V.",
+   "text": "Du kannst Dich kostenlos am Telefon, per Mail oder im Chat beraten lassen, egal worum es geht. Zwischen 16 und 27 Jahren kannst Du auch selbst im Team „Jugendliche beraten Jugendliche“ mitmachen.",
+   "sdgs": [
+    3
+   ],
+   "ort": "Wuppertal",
+   "url": "https://www.nummergegenkummer.de/kinder-und-jugendberatung/"
+  },
+  {
+   "name": "Deutsches Jugendrotkreuz",
+   "text": "Im Jugendverband des Deutschen Roten Kreuzes engagieren sich Menschen von 6 bis 27 Jahren für Gesundheit, Umwelt, Frieden und internationale Verständigung.",
+   "sdgs": [
+    3,
+    16
+   ],
+   "ort": "Berlin",
+   "url": "https://jugendrotkreuz.de/das-jugendrotkreuz/wer-wir-sind"
+  },
+  {
+   "name": "ArbeiterKind.de",
+   "text": "Wenn Du als Erste oder Erster in Deiner Familie studierst oder studieren willst, helfen Dir Ehrenamtliche in rund 80 lokalen Gruppen kostenlos weiter. Du kannst dort auch selbst mitmachen.",
+   "sdgs": [
+    4,
+    10
+   ],
+   "ort": "Berlin",
+   "url": "https://arbeiterkind.de/mitmachen/lokale-gruppen"
+  },
+  {
+   "name": "Plan International Deutschland – junges Engagement",
+   "text": "Zwischen 14 und 27 Jahren kannst Du Dich im Jugendbeirat, im Jugendnetzwerk oder als Youth Advocate für die Rechte und Freiheiten aller Geschlechter einsetzen. Ob gerade Plätze frei sind, steht auf der Seite.",
+   "sdgs": [
+    5,
+    10
+   ],
+   "ort": "Hamburg",
+   "url": "https://www.plan.de/fuer-jugendliche.html"
+  },
+  {
+   "name": "Girls'Day – Mädchen-Zukunftstag",
+   "text": "An diesem bundesweiten Tag lernen Mädchen Berufe und Studienfächer kennen, in denen bisher wenige Frauen arbeiten. Angebote vor Ort und digital findest Du im Radar; für Jungen gibt es den Boys'Day.",
+   "sdgs": [
+    5,
+    8
+   ],
+   "ort": "Bielefeld",
+   "url": "https://www.girls-day.de/maedchen/wie-mitmachen/so-geht-s"
+  },
+  {
+   "name": "Hilfetelefon „Gewalt gegen Frauen“",
+   "text": "Die Beratung ist rund um die Uhr erreichbar, kostenlos und vertraulich, per Telefon, Mail oder Chat. Du musst Deinen Namen nicht nennen.",
+   "sdgs": [
+    3,
+    5
+   ],
+   "ort": "Köln",
+   "url": "https://www.hilfetelefon.de/das-hilfetelefon/beratung/"
+  },
+  {
+   "name": "Viva con Agua de Sankt Pauli e. V.",
+   "text": "In vielen Städten organisieren ehrenamtliche Crews Aktionen für sauberes Trinkwasser. Du kannst Dich einer Crew anschließen oder auf Konzerten und Festivals Pfandbecher sammeln.",
+   "sdgs": [
+    6
+   ],
+   "ort": "Hamburg",
+   "url": "https://vivaconagua.org/mitmachen/crews"
+  },
+  {
+   "name": "Ingenieure ohne Grenzen e. V.",
+   "text": "In 27 Regionalgruppen arbeiten Ehrenamtliche an Projekten der Entwicklungszusammenarbeit im In- und Ausland mit. Gefragt sind auch Organisation, Öffentlichkeitsarbeit und Fundraising.",
+   "sdgs": [
+    6,
+    7,
+    9
+   ],
+   "ort": "Berlin",
+   "url": "https://www.ingenieure-ohne-grenzen.org/de/mitmachen/uebersicht-regionalgruppen"
+  },
+  {
+   "name": "Solarenergie-Förderverein Deutschland e. V. (SFV)",
+   "text": "Der Verein berät zu Solaranlagen, auch zu Steckersolar. Bei der Kampagne „packsdrauf“ kannst Du als Gast oder Gastgeber an Solarpartys in der Nachbarschaft teilnehmen.",
+   "sdgs": [
+    7,
+    13
+   ],
+   "ort": "Aachen",
+   "url": "https://www.sfv.de/tools/packsdrauf"
+  },
+  {
+   "name": "Stromspar-Check",
+   "text": "Wenn Du oder Deine Familie wenig Geld habt, bekommt Ihr hier eine kostenlose Energiespar-Beratung, zu Hause oder online. Den Termin könnt Ihr online, telefonisch oder per WhatsApp vereinbaren.",
+   "sdgs": [
+    1,
+    7
+   ],
+   "ort": "Freiburg im Breisgau",
+   "url": "https://stromspar-check.de/"
+  },
+  {
+   "name": "DGB-Jugend",
+   "text": "Bei „Dr. Azubi“ kannst Du Fragen zu Deiner Ausbildung stellen und bekommst anonym und kostenlos Antwort. Die Gewerkschaftsjugend setzt sich für junge Menschen in Betrieben, Berufsschulen und Hochschulen ein.",
+   "sdgs": [
+    8
+   ],
+   "ort": "Berlin",
+   "url": "https://jugend.dgb.de/ausbildung/beratung/dr-azubi"
+  },
+  {
+   "name": "Weltladen-Dachverband e. V.",
+   "text": "In Deutschland gibt es über 900 Weltläden, in denen meist Ehrenamtliche arbeiten. Du kannst im Verkauf, bei der Dekoration oder bei Bildungsarbeit zum Fairen Handel mithelfen.",
+   "sdgs": [
+    1,
+    8,
+    12
+   ],
+   "ort": "Mainz",
+   "url": "https://www.weltladen.de/weltladen-finden/"
+  },
+  {
+   "name": "Jugend hackt",
+   "text": "Zwischen 12 und 18 Jahren kannst Du in den Labs Gleichgesinnte aus Deiner Nähe treffen und mit Technik an eigenen Projekten arbeiten. Dazu kommen Workshops und Hackathons.",
+   "sdgs": [
+    4,
+    9
+   ],
+   "ort": "Berlin",
+   "url": "https://jugendhackt.org/labs/"
+  },
+  {
+   "name": "Stiftung Jugend forscht e. V.",
+   "text": "Von 15 bis 21 Jahren kannst Du mit einem eigenen Forschungsprojekt in der Sparte „Jugend forscht“ antreten, auch als Azubi. Es gibt Wettbewerbe auf Regional-, Landes- und Bundesebene.",
+   "sdgs": [
+    4,
+    9
+   ],
+   "ort": "Hamburg",
+   "url": "https://www.jugend-forscht.de/teilnahme.html"
+  },
+  {
+   "name": "Schule ohne Rassismus – Schule mit Courage",
+   "text": "Ihr könnt Eure Schule in das Netzwerk bringen, wenn mindestens 70 Prozent der Menschen an der Schule zustimmen. Die Seite erklärt die Schritte dorthin.",
+   "sdgs": [
+    4,
+    10,
+    16
+   ],
+   "ort": "Berlin",
+   "url": "https://www.schule-ohne-rassismus.org/mitmachen/courage-schule-werden/"
+  },
+  {
+   "name": "Jugendmigrationsdienste (JMD)",
+   "text": "Bundesweit beraten fast 500 Stellen junge Menschen mit Migrationshintergrund zwischen 12 und 27 Jahren und begleiten sie in Schule und Beruf. Es gibt auch eine Online-Beratung.",
+   "sdgs": [
+    4,
+    8,
+    10
+   ],
+   "ort": "Bonn",
+   "url": "https://www.jugendmigrationsdienste.de/ueber-jmd/jmd-finden"
+  },
+  {
+   "name": "ADFC – Allgemeiner Deutscher Fahrrad-Club e. V.",
+   "text": "Der ADFC setzt sich für sicheren Radverkehr ein und ist in mehr als 450 Städten und Orten vertreten. Ehrenamtliche organisieren dort zum Beispiel Radtouren und Aktionen.",
+   "sdgs": [
+    3,
+    11,
+    13
+   ],
+   "ort": "Berlin",
+   "url": "https://www.adfc.de/karte"
+  },
+  {
+   "name": "Jugendbauhütten der Deutschen Stiftung Denkmalschutz",
+   "text": "Zwischen 16 und 26 Jahren kannst Du in einer der 16 Jugendbauhütten ein Freiwilliges Soziales Jahr in der Denkmalpflege machen. Dabei lernst Du traditionelle Handwerkstechniken am Original.",
+   "sdgs": [
+    4,
+    8,
+    11
+   ],
+   "ort": "Bonn",
+   "url": "https://www.denkmalschutz.de/denkmale-erleben/jugendbauhuetten/bewerben.html"
+  },
+  {
+   "name": "Urbane Gärten (anstiftung)",
+   "text": "Auf der Gartenkarte findest Du Gemeinschaftsgärten. Wenn Ihr selbst einen gründen wollt, berät Euch die Stiftung.",
+   "sdgs": [
+    2,
+    11,
+    15
+   ],
+   "ort": "München",
+   "url": "https://urbane-gaerten.de/urbane-gaerten/gaerten-im-ueberblick"
+  },
+  {
+   "name": "Bundesverband Soziokultur e. V.",
+   "text": "Soziokulturelle Zentren bieten Räume für Begegnung, Kreativität und Teilhabe. Auf der Karte findest Du Einrichtungen in Deiner Nähe.",
+   "sdgs": [
+    10,
+    11,
+    16
+   ],
+   "ort": "Berlin",
+   "url": "https://soziokultur.de/ueber-uns/mitglieder/"
+  },
+  {
+   "name": "Freiwilligendienste Kultur und Bildung (BKJ)",
+   "text": "Beim FSJ Kultur, FSJ Schule oder FSJ Politik arbeitest Du in einer Einrichtung für Kultur, Bildung oder Politik mit. Über die Seite findest Du Einsatzplätze und Beratung.",
+   "sdgs": [
+    4,
+    11,
+    16
+   ],
+   "ort": "Berlin",
+   "url": "https://freiwilligendienste-kultur-bildung.de/"
+  },
+  {
+   "name": "Netzwerk Reparatur-Initiativen (anstiftung)",
+   "text": "Hier findest Du Repair-Cafés in allen Bundesländern, in denen Ihr gemeinsam kaputte Dinge repariert. Wer selbst eine Initiative gründen will, bekommt Beratung.",
+   "sdgs": [
+    9,
+    12
+   ],
+   "ort": "München",
+   "url": "https://www.reparatur-initiativen.de/orte"
+  },
+  {
+   "name": "BUNDjugend",
+   "text": "Du kannst bei Aktionen, Workshops und Arbeitskreisen zu Umweltschutz und Klimagerechtigkeit mitmachen. Mitglied musst Du dafür nicht sein.",
+   "sdgs": [
+    12,
+    13,
+    15
+   ],
+   "ort": "Berlin",
+   "url": "https://www.bundjugend.de/mitmachen/"
+  },
+  {
+   "name": "NAJU – Naturschutzjugend im NABU",
+   "text": "Für 14- bis 27-Jährige gibt es Angebote zu praktischem Naturschutz, Artenkenntnis und Umweltpolitik. Bei den „Trashbusters“ geht es gegen Müll in Landschaften, Flüssen und Meeren; Gruppen vor Ort erreichst Du über die Landesverbände.",
+   "sdgs": [
+    13,
+    14,
+    15
+   ],
+   "ort": "Berlin",
+   "url": "https://www.naju.de/%C3%BCber-uns/landesverb%C3%A4nde/"
+  },
+  {
+   "name": "Bergwaldprojekt e. V.",
+   "text": "Freiwillige arbeiten in Wäldern, Mooren und im Offenland an verschiedenen Orten in Deutschland mit. Für 14- bis 17-Jährige gibt es eigene Jugendwochen.",
+   "sdgs": [
+    13,
+    15
+   ],
+   "ort": "Höchberg",
+   "url": "https://www.bergwaldprojekt.de/projekte/freiwilligenprojekte"
+  },
+  {
+   "name": "World Cleanup Day Deutschland (Let's Do It! Germany e. V.)",
+   "text": "Mit der Umkreissuche findest Du Müllsammelaktionen in Deiner Umgebung. Wenn keine dabei ist, kannst Du selbst eine anmelden.",
+   "sdgs": [
+    11,
+    12,
+    14
+   ],
+   "ort": "Oberhof",
+   "url": "https://www.worldcleanupday.de/events/"
+  },
+  {
+   "name": "Ökologische Freiwilligendienste (FÖJ und ÖBFD)",
+   "text": "Zwischen 16 und 26 Jahren kannst Du ein Freiwilliges Ökologisches Jahr machen, zum Beispiel in einem Nationalpark, einem Umweltbildungszentrum oder auf einem Biohof. Die Seite zeigt Einsatzstellen und Beratung in Deiner Region.",
+   "sdgs": [
+    13,
+    14,
+    15
+   ],
+   "ort": "Berlin",
+   "url": "https://oeko-freiwillig.de/einsatzstellen/"
+  },
+  {
+   "name": "Amnesty International Deutschland e. V.",
+   "text": "Du kannst Dich für Menschenrechte einsetzen und dafür Kontakt zu einer Gruppe in Deiner Nähe aufnehmen. Es gibt auch Gruppen zu einzelnen Ländern und Themen.",
+   "sdgs": [
+    5,
+    10,
+    16
+   ],
+   "ort": "Berlin",
+   "url": "https://www.amnesty.de/mitmachen/gruppe-finden"
+  },
+  {
+   "name": "Schüler*innen Helfen Leben",
+   "text": "Beim Sozialen Tag tauschst Du die Schule für einen Tag gegen einen Job und spendest den Lohn für Jugend- und Bildungsprojekte. Auch ein einjähriger Freiwilligendienst ist möglich.",
+   "sdgs": [
+    4,
+    16,
+    17
+   ],
+   "ort": "Berlin",
+   "url": "https://www.schueler-helfen-leben.de/sozialer-tag/der-soziale-tag/"
+  },
+  {
+   "name": "Deutscher Bundesjugendring (DBJR)",
+   "text": "Die Seite stellt 29 Jugendverbände und 16 Landesjugendringe vor. So kannst Du einen Verband finden, der zu Dir passt.",
+   "sdgs": [
+    16,
+    17
+   ],
+   "ort": "Berlin",
+   "url": "https://www.dbjr.de/ueber-uns/mitgliedsorganisationen"
+  },
+  {
+   "name": "weltwärts",
+   "text": "Mit dem entwicklungspolitischen Freiwilligendienst gehst Du ab 18 Jahren für 6 bis 24 Monate in ein Land des Globalen Südens. Die Beratung ist kostenlos.",
+   "sdgs": [
+    10,
+    17
+   ],
+   "ort": "Bonn",
+   "url": "https://www.weltwaerts.de/de/bewerben-und-auswahl-freiwillige.html"
+  },
+  {
+   "name": "bagfa – Freiwilligenagenturen in Deutschland",
+   "text": "Freiwilligenagenturen beraten Dich vor Ort, wenn Du ein Ehrenamt suchst. Auf der Engagement-Karte findest Du Angebote und Agenturen.",
+   "sdgs": [
+    11,
+    17
+   ],
+   "ort": "Berlin",
+   "url": "https://bagfa.de/engagement-karte/"
+  }
+ ],
+ "laender": [
+  {
+   "name": "DEAB – Dachverband für globale Gerechtigkeit Baden-Württemberg e. V.",
+   "laender": [
+    "Baden-Württemberg"
+   ],
+   "strasse": "Vogelsangstraße 62",
+   "plz": "70197",
+   "ort": "Stuttgart",
+   "url": "https://www.deab.de/"
+  },
+  {
+   "name": "Eine Welt Netzwerk Bayern e. V.",
+   "laender": [
+    "Bayern"
+   ],
+   "strasse": "Metzgplatz 3",
+   "plz": "86150",
+   "ort": "Augsburg",
+   "url": "https://www.eineweltnetzwerkbayern.de/"
+  },
+  {
+   "name": "Berliner Entwicklungspolitischer Ratschlag e. V. (BER)",
+   "laender": [
+    "Berlin"
+   ],
+   "strasse": "Am Sudhaus 2",
+   "plz": "12053",
+   "ort": "Berlin",
+   "url": "https://eineweltstadt.berlin/"
+  },
+  {
+   "name": "VENROB – Verbund Entwicklungspolitischer Nichtregierungsorganisationen Brandenburgs e. V.",
+   "laender": [
+    "Brandenburg"
+   ],
+   "strasse": "Tuchmacherstraße 49",
+   "plz": "14482",
+   "ort": "Potsdam",
+   "url": "https://venrob.de/"
+  },
+  {
+   "name": "bremen.global e. V. – Netzwerk für weltweite Gerechtigkeit",
+   "laender": [
+    "Bremen"
+   ],
+   "strasse": "Am Deich 45",
+   "plz": "28199",
+   "ort": "Bremen",
+   "url": "https://bremen-global.de/"
+  },
+  {
+   "name": "hamburg.global (Nutzwerk Hamburg Global e. V.)",
+   "laender": [
+    "Hamburg"
+   ],
+   "strasse": "Osterstraße 58",
+   "plz": "20259",
+   "ort": "Hamburg",
+   "url": "https://hamburg.global/kontakt/"
+  },
+  {
+   "name": "Entwicklungspolitisches Netzwerk Hessen e. V. (EPN Hessen)",
+   "laender": [
+    "Hessen"
+   ],
+   "strasse": "Vilbeler Straße 36",
+   "plz": "60313",
+   "ort": "Frankfurt am Main",
+   "url": "https://www.epn-hessen.de/"
+  },
+  {
+   "name": "Eine-Welt-Landesnetzwerk Mecklenburg-Vorpommern e. V.",
+   "laender": [
+    "Mecklenburg-Vorpommern"
+   ],
+   "strasse": "Kröpeliner Straße 10",
+   "plz": "18055",
+   "ort": "Rostock",
+   "url": "https://www.eine-welt-mv.de/"
+  },
+  {
+   "name": "Niedersachsen.GLOBAL e. V.",
+   "laender": [
+    "Niedersachsen"
+   ],
+   "strasse": "Hausmannstraße 9-10",
+   "plz": "30159",
+   "ort": "Hannover",
+   "url": "https://niedersachsen.global/"
+  },
+  {
+   "name": "Eine Welt Netz NRW e. V.",
+   "laender": [
+    "Nordrhein-Westfalen"
+   ],
+   "strasse": "Achtermannstraße 10-12",
+   "plz": "48143",
+   "ort": "Münster",
+   "url": "https://www.eine-welt-netz-nrw.de/"
+  },
+  {
+   "name": "Entwicklungspolitisches Landesnetzwerk Rheinland-Pfalz e. V. (ELAN)",
+   "laender": [
+    "Rheinland-Pfalz"
+   ],
+   "strasse": "Frauenlobstraße 15-19",
+   "plz": "55118",
+   "ort": "Mainz",
+   "url": "https://elan-rlp.de/"
+  },
+  {
+   "name": "Netzwerk Entwicklungspolitik im Saarland e. V. (NES)",
+   "laender": [
+    "Saarland"
+   ],
+   "strasse": "Evangelisch-Kirch-Straße 8",
+   "plz": "66111",
+   "ort": "Saarbrücken",
+   "url": "https://www.nes-web.de/start/"
+  },
+  {
+   "name": "Entwicklungspolitisches Netzwerk Sachsen e. V. (ENS)",
+   "laender": [
+    "Sachsen"
+   ],
+   "strasse": "Kreuzstraße 7",
+   "plz": "01067",
+   "ort": "Dresden",
+   "url": "https://www.einewelt-sachsen.de/"
+  },
+  {
+   "name": "EINE WELT Netzwerk Sachsen-Anhalt e. V.",
+   "laender": [
+    "Sachsen-Anhalt"
+   ],
+   "strasse": "Johannisstraße 18",
+   "plz": "06844",
+   "ort": "Dessau-Roßlau",
+   "url": "https://www.einewelt-lsa.de/"
+  },
+  {
+   "name": "Bündnis Eine Welt Schleswig-Holstein e. V. (BEI)",
+   "laender": [
+    "Schleswig-Holstein"
+   ],
+   "strasse": "Sophienblatt 100",
+   "plz": "24114",
+   "ort": "Kiel",
+   "url": "https://www.bei-sh.org/"
+  },
+  {
+   "name": "Eine Welt Netzwerk Thüringen e. V. (EWNT)",
+   "laender": [
+    "Thüringen"
+   ],
+   "strasse": "Käthe-Kollwitz-Straße 17",
+   "plz": "07743",
+   "ort": "Jena",
+   "url": "https://www.ewnt.de/"
+  }
+ ]
+}

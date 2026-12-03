@@ -1,0 +1,76 @@
+{
+  "was": {
+    "titel": "Was ist BNE?",
+    "text": "Bildung für nachhaltige Entwicklung – kurz BNE – will Menschen befähigen, die Folgen ihres Handelns für die Welt zu verstehen und verantwortungsvolle Entscheidungen zu treffen. Es geht nicht nur um Wissen über Klima oder Armut, sondern um Fähigkeiten: vorausschauend denken, Zusammenhänge erkennen, mit anderen gemeinsam planen, Widersprüche aushalten und selbst aktiv werden.",
+    "punkte": [
+      "BNE ist ausdrücklich Teil der Agenda 2030: Unterziel 4.7.",
+      "BNE findet überall statt – in Kita, Schule, Ausbildung, Hochschule, Museum, Verein, Betrieb.",
+      "BNE gibt keine fertigen Antworten vor, sondern stärkt eigenes Urteilen und Handeln."
+    ]
+  },
+  "einleitungSaeulen": "Nachhaltige Entwicklung wird oft mit drei Säulen erklärt: Ökologie, Ökonomie und Soziales. Sie tragen gemeinsam das Dach einer guten Zukunft – fällt eine weg, wird es wackelig. Auch die Agenda 2030 nennt diese drei Dimensionen. Viele Städte und Fachleute sagen: Es braucht eine vierte Säule – die Kultur. Diesen Gedanken vertritt auch diese App – als Position, nicht als offizielle Definition der Vereinten Nationen.",
+  "saeulen": [
+    {
+      "id": "oekologisch",
+      "name": "Ökologie",
+      "frage": "Wie erhalten wir unsere natürlichen Lebensgrundlagen?",
+      "text": "Klima, Wasser, Böden, Luft und Artenvielfalt sind die Grundlage allen Lebens. Die ökologische Säule fragt, wie wir sie so nutzen, dass sie dauerhaft erhalten bleiben – innerhalb der Belastungsgrenzen der Erde.",
+      "beispiele": ["Klimaschutz", "Artenvielfalt", "Ressourcen schonen", "saubere Gewässer"]
+    },
+    {
+      "id": "oekonomisch",
+      "name": "Ökonomie",
+      "frage": "Wie wirtschaften wir, damit es dauerhaft für alle reicht?",
+      "text": "Eine nachhaltige Wirtschaft sichert Einkommen und Versorgung, ohne auf Kosten anderer Länder, späterer Generationen oder der Natur zu leben. Dazu gehören faire Lieferketten, Kreislaufwirtschaft und gute Arbeit.",
+      "beispiele": ["fairer Handel", "Kreislaufwirtschaft", "gute Arbeit", "verantwortungsvolle Unternehmen"]
+    },
+    {
+      "id": "sozial",
+      "name": "Soziales",
+      "frage": "Wie leben wir gerecht zusammen?",
+      "text": "Die soziale Säule steht für Gerechtigkeit, Teilhabe, Gesundheit, Bildung, Frieden und Menschenrechte – für alle, hier und weltweit, heute und morgen.",
+      "beispiele": ["Chancengleichheit", "Gesundheit", "Bildung", "Demokratie und Mitbestimmung"]
+    },
+    {
+      "id": "kulturell",
+      "name": "Kultur",
+      "frage": "Welche Werte, Geschichten und Lebensweisen tragen unsere Zukunft?",
+      "text": "Kultur ist mehr als Theater, Museum und Konzert. Sie umfasst Werte, Traditionen, Sprachen, Wissen, Kunst und Lebensweisen – also die Art, wie wir leben wollen. Nachhaltige Entwicklung ist deshalb nicht nur eine technische, sondern auch eine kulturelle Aufgabe. Ohne kulturellen Wandel verändern sich Gewohnheiten nicht.",
+      "beispiele": ["kulturelle Vielfalt", "Kulturerbe", "Kunst als Zukunftslabor", "kulturelle Teilhabe für alle"]
+    }
+  ],
+  "kultur": {
+    "titel": "Warum wir Kultur als eigene Säule sehen",
+    "absaetze": [
+      "Im klassischen Drei-Säulen-Modell taucht Kultur höchstens am Rand auf, meist unter „Soziales“. Das greift aus unserer Sicht zu kurz. Denn ob wir klimafreundlicher leben, gerechter teilen oder anders wirtschaften, hängt an Werten, Gewohnheiten und Vorstellungen von einem guten Leben – und die sind kulturell geprägt.",
+      "Kultur ist dabei doppelt wichtig: Sie ist ein eigener Wert, der geschützt werden muss – Sprachen, Traditionen, Kulturerbe, künstlerische Freiheit. Und sie ist ein Motor für Wandel: Kunst macht Zukunft vorstellbar, schafft Räume für Begegnung und Debatte und erreicht Menschen, die Statistiken nicht erreichen.",
+      "Diese Sicht hat Rückhalt: Jon Hawkes machte 2001 den Gedanken der „vierten Säule“ bekannt, den schon andere vor ihm vertraten. Im selben Jahr forderte das Tutzinger Manifest in Deutschland, die kulturell-ästhetische Dimension nachhaltiger Entwicklung zu stärken – nicht als Säule, sondern quer durch alle Bereiche. Der Weltverband der Städte und Kommunen (UCLG) nannte Kultur 2010 in einem Grundsatzpapier die vierte Säule. 2022 forderten 150 Staaten auf der UNESCO-Konferenz Mondiacult ein eigenes Kulturziel für die Zeit nach 2030. 2025 wurde das auf der Folgekonferenz in Barcelona bekräftigt. Beschlossen ist es noch nicht."
+    ],
+    "inDerAgenda": [
+      "4.7 – Bildung für nachhaltige Entwicklung, inklusive Wertschätzung kultureller Vielfalt und des Beitrags der Kultur.",
+      "8.9 und 12.b – Nachhaltiger Tourismus, der lokale Kultur und Produkte fördert.",
+      "11.4 – Das Kultur- und Naturerbe der Welt schützen."
+    ]
+  },
+  "kompetenz": {
+    "titel": "Gestaltungskompetenz",
+    "text": "Ein zentrales Ziel von BNE in Deutschland ist die „Gestaltungskompetenz“ (nach Gerhard de Haan): die Fähigkeit, Wissen über nachhaltige Entwicklung anzuwenden und Probleme nicht nachhaltiger Entwicklung zu erkennen. Dazu gehören zum Beispiel:",
+    "punkte": [
+      "vorausschauend denken und mit Unsicherheit umgehen",
+      "Perspektiven anderer einnehmen – auch anderer Kulturen und Generationen",
+      "interdisziplinär Zusammenhänge erkennen",
+      "gemeinsam mit anderen planen und handeln",
+      "Zielkonflikte abwägen",
+      "sich und andere motivieren, aktiv zu werden"
+    ]
+  },
+  "programme": {
+    "titel": "BNE in Deutschland und weltweit",
+    "punkte": [
+      { "name": "BNE 2030", "text": "UNESCO-Programm 2020–2030, um BNE weltweit in allen Bildungsbereichen zu verankern." },
+      { "name": "Nationaler Aktionsplan BNE", "text": "Seit 2017 die deutsche Roadmap mit Zielen und Empfehlungen für alle Bildungsbereiche." },
+      { "name": "Whole Institution Approach", "text": "Nicht nur über Nachhaltigkeit reden, sondern die ganze Einrichtung nachhaltig gestalten – vom Einkauf bis zur Mitbestimmung." },
+      { "name": "Orientierungsrahmen Globale Entwicklung", "text": "Leitfaden von Kultusministerkonferenz und Entwicklungsministerium für BNE in der Schule." }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "einleitung": "Viele Fachleute und Städte sehen Kultur als eigene, vierte Säule der Nachhaltigkeit. Hier siehst Du, wie das in der Praxis aussieht, und zu jedem der 17 Ziele ein Werk, das einen anderen Blick darauf eröffnet.",
+  "praxis": [
+    {
+      "name": "Orchester des Wandels",
+      "ort": "bundesweit",
+      "text": "Musikerinnen und Musiker aus mehr als 40 Orchestern setzen sich gemeinsam für Klima- und Artenschutz ein. In Madagaskar unterstützen sie die Aufforstung von Regenwald. Dort wachsen auch Palisander und Ebenholz, Hölzer, aus denen Instrumente gebaut werden.",
+      "url": "https://www.orchester-des-wandels.de",
+      "sdgs": [
+        13,
+        15,
+        17
+      ]
+    },
+    {
+      "name": "Hanseatische Materialverwaltung",
+      "ort": "Hamburg",
+      "text": "Was nach Filmdreh, Messe oder Theaterproduktion sonst im Container landen würde, wird hier gesammelt und weitergegeben: Kulissen, Möbel, Stoffe, Requisiten. Ein Fundus für neue Ideen.",
+      "url": "https://www.hanseatische-materialverwaltung.de",
+      "sdgs": [
+        11,
+        12
+      ]
+    },
+    {
+      "name": "Klimahaus Bremerhaven",
+      "ort": "Bremerhaven",
+      "text": "Eine Reise um die Welt entlang des achten Längengrads, durch verschiedene Klimazonen und zu den Menschen, die dort leben. 2022 gab es dafür den Nationalen Preis Bildung für nachhaltige Entwicklung.",
+      "url": "https://www.klimahaus-bremerhaven.de",
+      "sdgs": [
+        4,
+        13
+      ]
+    },
+    {
+      "name": "Programm Zero",
+      "ort": "bundesweit",
+      "text": "Die Kulturstiftung des Bundes fördert von 2022 bis 2027 insgesamt 47 Projekte, in denen Kultureinrichtungen klimaneutrale Arten des Produzierens und neue künstlerische Formen ausprobieren. Neue Anträge sind derzeit nicht möglich.",
+      "url": "https://www.kulturstiftung-des-bundes.de/zero",
+      "sdgs": [
+        12,
+        13
+      ]
+    },
+    {
+      "name": "Aktionsnetzwerk Nachhaltigkeit in Kultur und Medien",
+      "ort": "bundesweit",
+      "text": "Wissen und Werkzeuge für Kultur- und Medienbetriebe, die ihren ökologischen Fußabdruck verkleinern wollen. Hier findest Du auch Teile des Angebots der Green Culture Anlaufstelle, die der Bund von 2023 bis Ende August 2026 gefördert hat.",
+      "url": "https://aktionsnetzwerk-nachhaltigkeit.de",
+      "sdgs": [
+        12,
+        13,
+        17
+      ]
+    },
+    {
+      "name": "Die Bauhütten der großen Kirchen",
+      "ort": "Europa",
+      "text": "Seit dem Mittelalter geben Dom- und Münsterbauhütten ihr Handwerk weiter. Erhalten statt neu bauen, über Generationen denken. Seit 2020 stehen sie im UNESCO-Register Guter Praxisbeispiele zum Immateriellen Kulturerbe.",
+      "url": "https://www.unesco.de/staette/bauhuettenwesen",
+      "sdgs": [
+        4,
+        8,
+        11
+      ]
+    }
+  ],
+  "werke": [
+    {
+      "sdg": 1,
+      "titel": "Ein Weberaufstand",
+      "von": "Käthe Kollwitz",
+      "art": "Druckgrafik, 1893–1897",
+      "text": "Sechs Blätter über Not, Wut und Widerstand von Weberfamilien. Kollwitz zeigt Armut nicht als Schicksal, sondern als Unrecht.",
+      "frage": "Wie werden arme Menschen heute in Bildern gezeigt?",
+      "url": "https://www.kollwitz.de/sammlung/weberaufstand"
+    },
+    {
+      "sdg": 2,
+      "titel": "Die Kartoffelesser",
+      "von": "Vincent van Gogh",
+      "art": "Gemälde, 1885",
+      "text": "Fünf Menschen teilen sich am Abend eine Schüssel Kartoffeln. Van Gogh wollte zeigen, dass sie ihr Essen mit den eigenen Händen aus der Erde geholt und ehrlich verdient haben.",
+      "frage": "Weißt Du, wer Dein Essen angebaut hat?",
+      "url": "https://www.vangoghmuseum.nl/en/collection/s0005v1962"
+    },
+    {
+      "sdg": 3,
+      "titel": "Ignorance = Fear, Silence = Death",
+      "von": "Keith Haring",
+      "art": "Plakat, 1989",
+      "text": "Drei Figuren halten sich Augen, Ohren und Mund zu. Haring hatte etwa ein Jahr zuvor selbst die Diagnose AIDS erhalten. Das Plakat für die Gruppe ACT UP wendet sich gegen Unwissen und Schweigen.",
+      "frage": "Über welche Krankheiten wird bis heute geschwiegen?",
+      "url": "https://collections.vam.ac.uk/item/O225883/poster-keith-haring"
+    },
+    {
+      "sdg": 4,
+      "titel": "Ich bin Malala",
+      "von": "Malala Yousafzai mit Christina Lamb",
+      "art": "Buch, 2013",
+      "text": "Die Geschichte eines Mädchens aus Pakistan, das sich für Schulbildung einsetzt, einen Anschlag überlebt und weitermacht. 2014 erhielt Malala den Friedensnobelpreis.",
+      "frage": "Wofür würdest Du Deine Stimme erheben?",
+      "url": "https://malala.org/malalas-story"
+    },
+    {
+      "sdg": 5,
+      "titel": "Do Women Have To Be Naked To Get Into the Met. Museum?",
+      "von": "Guerrilla Girls",
+      "art": "Plakat, 1989",
+      "text": "Künstlerinnen mit Gorillamasken haben im Metropolitan Museum in New York nachgezählt: In den Abteilungen für moderne Kunst waren weniger als 5 Prozent der Kunstschaffenden Frauen, aber 85 Prozent der Akte zeigten Frauen.",
+      "frage": "Zähl im nächsten Museum mal nach. Was findest Du?",
+      "url": "https://www.guerrillagirls.com/naked-through-the-ages"
+    },
+    {
+      "sdg": 6,
+      "titel": "Und dann der Regen",
+      "von": "Icíar Bollaín",
+      "art": "Spielfilm, 2010 (empfohlen ab 14)",
+      "text": "Ein Filmteam dreht in Bolivien über Kolumbus und gerät in die Proteste gegen die Privatisierung des Wassers. Plötzlich wiederholt sich Geschichte vor der Kamera.",
+      "frage": "Darf Wasser jemandem gehören?",
+      "url": "https://www.kinofenster.de/filme/filme-des-monats/34607/und-dann-der-regen-tambien-la-lluvia"
+    },
+    {
+      "sdg": 7,
+      "titel": "Little Sun",
+      "von": "Olafur Eliasson und Frederik Ottesen",
+      "art": "Solarlampe und Kunstprojekt, 2012",
+      "text": "Eine kleine gelbe Sonne zum Umhängen: Kunstwerk und Solarlampe zugleich, gedacht für Menschen ohne Stromanschluss.",
+      "frage": "Wann ist ein Gegenstand Kunst, wann Technik?",
+      "url": "https://littlesun.org/about/"
+    },
+    {
+      "sdg": 8,
+      "titel": "Moderne Zeiten",
+      "von": "Charlie Chaplin",
+      "art": "Spielfilm, 1936 (ab 6)",
+      "text": "Der Tramp gerät am Fließband buchstäblich ins Getriebe. Komisch, traurig und immer noch aktuell.",
+      "frage": "Wo geben heute Maschinen oder Apps den Takt vor?",
+      "url": "https://www.charliechaplin.com/en/films/6-modern-times"
+    },
+    {
+      "sdg": 9,
+      "titel": "Der Junge, der den Wind einfing",
+      "von": "William Kamkwamba und Bryan Mealer",
+      "art": "Buch, 2009; verfilmt 2019 (ab 12)",
+      "text": "Ein Jugendlicher in Malawi baut aus Schrott und Büchereiwissen ein Windrad und bringt Strom ins Haus seiner Familie.",
+      "frage": "Welches Problem bei Dir vor Ort würdest Du gern lösen?",
+      "url": "https://www.ted.com/talks/william_kamkwamba_how_i_harnessed_the_wind"
+    },
+    {
+      "sdg": 10,
+      "titel": "Parasite",
+      "von": "Bong Joon-ho",
+      "art": "Spielfilm, 2019 (ab 16)",
+      "text": "Eine Familie aus dem Kellergeschoss schleicht sich in das Leben einer reichen Familie ein. Oben und unten werden zu echten Treppen.",
+      "frage": "Woran merkst Du im Alltag, wer oben und wer unten ist?",
+      "url": "https://www.visionkino.de/filmtipps/filmtipp/parasite/"
+    },
+    {
+      "sdg": 11,
+      "titel": "7000 Eichen",
+      "von": "Joseph Beuys",
+      "art": "Aktion in Kassel, 1982–1987",
+      "text": "Zur documenta 7 begann Beuys, in Kassel 7.000 Bäume pflanzen zu lassen, neben jedem ein Basaltstein. Die meisten sind Eichen. Den letzten Baum setzte 1987 sein Sohn Wenzel, denn Beuys war inzwischen gestorben. Das Kunstwerk wächst bis heute.",
+      "frage": "Was würdest Du in Deiner Stadt pflanzen oder verändern?",
+      "url": "https://www.kassel.de/buerger/kunst_und_kultur/eichen-von-joseph-beuys.php"
+    },
+    {
+      "sdg": 12,
+      "titel": "Trash People",
+      "von": "HA Schult",
+      "art": "Skulpturen, seit 1996",
+      "text": "Hunderte lebensgroße Figuren aus Abfall, aufgestellt an berühmten Orten der Welt. Unser Müll sieht uns an.",
+      "frage": "Wie sähe die Figur aus Deinem Müll einer Woche aus?",
+      "url": "https://haschult.de/action/trashpeople"
+    },
+    {
+      "sdg": 13,
+      "titel": "For Seasons",
+      "von": "NDR Elbphilharmonie Orchester nach Antonio Vivaldi",
+      "art": "Konzert, 2019",
+      "text": "Vivaldis „Vier Jahreszeiten“, mit einem Algorithmus anhand von Klimadaten verändert. Der Sommer schiebt sich in den Frühling, und ein Teil der Vogelstimmen fehlt.",
+      "frage": "Welches Geräusch aus der Natur würdest Du am meisten vermissen?",
+      "url": "https://www.deutschland.de/de/topic/kultur/musik-gegen-rassismus-und-fuer-klimaschutz"
+    },
+    {
+      "sdg": 14,
+      "titel": "Crochet Coral Reef",
+      "von": "Margaret und Christine Wertheim",
+      "art": "Gemeinschaftsprojekt, seit 2005",
+      "text": "Ein gehäkeltes Korallenriff, an dem weltweit Tausende Menschen mitarbeiten, auch mit Plastikresten. Für die Ausstellung in Baden-Baden 2022 kamen rund 40.000 Korallen von über 4.000 Menschen zusammen.",
+      "frage": "Was entsteht, wenn viele ein kleines Stück beitragen?",
+      "url": "https://crochetcoralreef.org/about/"
+    },
+    {
+      "sdg": 15,
+      "titel": "Das Salz der Erde",
+      "von": "Wim Wenders und Juliano Ribeiro Salgado",
+      "art": "Dokumentarfilm, 2014 (ab 12)",
+      "text": "Der Fotograf Sebastião Salgado hat jahrelang Armut und Krieg dokumentiert und gerät darüber in eine Krise. Er wendet sich der Natur zu. Seine Frau Lélia und er forsten die geschädigte Farm der Familie in Brasilien wieder auf.",
+      "frage": "Welcher Ort in Deiner Nähe könnte wieder aufleben?",
+      "url": "https://kinofenster.de/filme/filmarchiv/salz-der-erde-nik-film"
+    },
+    {
+      "sdg": 16,
+      "titel": "Guernica",
+      "von": "Pablo Picasso",
+      "art": "Gemälde, 1937",
+      "text": "Picassos Antwort auf die Bombardierung der baskischen Stadt Guernica durch deutsche und italienische Flugzeuge im April 1937. In Grautönen, ohne Helden, eine Anklage gegen den Krieg.",
+      "frage": "Kann ein Bild etwas gegen Krieg ausrichten?",
+      "url": "https://guernica.museoreinasofia.es/en"
+    },
+    {
+      "sdg": 17,
+      "titel": "West-Eastern Divan Orchestra",
+      "von": "Daniel Barenboim und Edward Said",
+      "art": "Orchester, gegründet 1999",
+      "text": "Israelische, palästinensische und andere arabische Musikerinnen und Musiker spielen gemeinsam. Nicht als Lösung des Konflikts, sondern um einander zuzuhören.",
+      "frage": "Mit wem müsstest Du Dich mal an einen Tisch setzen?",
+      "url": "https://west-eastern-divan.org/principles"
+    }
+  ]
+}

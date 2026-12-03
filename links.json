@@ -1,0 +1,47 @@
+[
+  {
+    "kategorie": "Die 17 Ziele",
+    "links": [
+      { "titel": "17 Ziele", "url": "https://17ziele.de", "text": "Die deutsche SDG-Kampagne von Engagement Global" },
+      { "titel": "UN: Sustainable Development Goals", "url": "https://sdgs.un.org/goals", "text": "Offizielle UN-Seite mit allen Unterzielen (Englisch)" },
+      { "titel": "SDG-Indikatoren für Deutschland", "url": "https://sdg-indikatoren.de", "text": "Statistisches Bundesamt: Wo steht Deutschland?" },
+      { "titel": "Our World in Data: SDG Tracker", "url": "https://ourworldindata.org/sdgs", "text": "Weltweite Daten anschaulich aufbereitet (Englisch)" },
+      { "titel": "Sustainable Development Report", "url": "https://dashboards.sdgindex.org", "text": "Länder-Ranking zu den SDGs (Englisch)" }
+    ]
+  },
+  {
+    "kategorie": "Bildung für nachhaltige Entwicklung",
+    "links": [
+      { "titel": "BNE-Portal", "url": "https://www.bne-portal.de", "text": "Das Portal zu BNE in Deutschland, mit Terminen und Materialien" },
+      { "titel": "Deutsche UNESCO-Kommission", "url": "https://www.unesco.de", "text": "BNE, Welterbe und Kultur" },
+      { "titel": "Globales Lernen", "url": "https://www.globaleslernen.de", "text": "Materialien und Angebote für Schule und Jugendarbeit" },
+      { "titel": "Engagement Global", "url": "https://www.engagement-global.de", "text": "Förderung, Beratung und Programme für Engagement" }
+    ]
+  },
+  {
+    "kategorie": "Nachhaltigkeit in Deutschland",
+    "links": [
+      { "titel": "Rat für Nachhaltige Entwicklung", "url": "https://www.nachhaltigkeitsrat.de", "text": "Berät die Bundesregierung, organisiert die Aktionstage" },
+      { "titel": "RENN – Regionale Netzstellen", "url": "https://www.renn-netzwerk.de", "text": "Nachhaltigkeitsinitiativen in Deiner Region" },
+      { "titel": "Portal für nachhaltige Kommunen", "url": "https://nachhaltigekommunen.de", "text": "Wie nachhaltig ist Deine Stadt?" },
+      { "titel": "Umweltbundesamt", "url": "https://www.umweltbundesamt.de", "text": "Daten und Tipps zu Umwelt und Klima" }
+    ]
+  },
+  {
+    "kategorie": "Kultur und Nachhaltigkeit",
+    "links": [
+      { "titel": "Agenda 21 for culture (UCLG)", "url": "https://www.agenda21culture.net", "text": "Das Netzwerk hinter der Idee der vierten Säule (Englisch)" },
+      { "titel": "UNESCO: Kultur für nachhaltige Entwicklung", "url": "https://www.unesco.de/themen/kultur/kultur-fuer-nachhaltige-entwicklung/", "text": "Wie Kultur zu den 17 Zielen beiträgt" },
+      { "titel": "Aktionsnetzwerk Nachhaltigkeit in Kultur und Medien", "url": "https://aktionsnetzwerk-nachhaltigkeit.de", "text": "Klimaschutz im Kulturbetrieb" }
+    ]
+  },
+  {
+    "kategorie": "Selbst aktiv werden",
+    "links": [
+      { "titel": "CO₂-Rechner des Umweltbundesamts", "url": "https://uba.co2-rechner.de", "text": "Wie groß ist Dein CO₂-Fußabdruck?" },
+      { "titel": "Footprint-Rechner", "url": "https://www.footprintcalculator.org", "text": "Wie viele Erden brauchst Du?" },
+      { "titel": "weltwärts", "url": "https://www.weltwaerts.de", "text": "Freiwilligendienst im Globalen Süden" },
+      { "titel": "Deutsche Aktionstage Nachhaltigkeit", "url": "https://gemeinschaftswerk-nachhaltigkeit.de/aktionstage", "text": "Eigene Aktion anmelden oder mitmachen" }
+    ]
+  }
+]
