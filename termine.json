@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-03",
- "hinweis": "Termine am 2. Dezember 2026 geprüft, sie werden jede Woche aktualisiert. Bei großen Veranstaltungen kann sich kurzfristig etwas ändern, schau vorher auf die verlinkte Seite.",
+ "stand": "2026-12-07",
+ "hinweis": "Termine am 7. Dezember 2026 geprüft, sie werden jede Woche aktualisiert. Bei großen Veranstaltungen kann sich kurzfristig etwas ändern, schau vorher auf die verlinkte Seite.",
  "termine": [
   {
    "id": "bildung",
@@ -449,6 +449,29 @@
     1,
     8,
     12
+   ],
+   "bne": true
+  },
+  {
+   "id": "klimaanpassung",
+   "titel": "Woche der Klimaanpassung",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-09-20",
+    "bis": "2027-09-26",
+    "danach": {
+     "typ": "monat",
+     "monat": 9,
+     "hinweis": "jährlich im September"
+    }
+   },
+   "ort": "bundesweit",
+   "text": "Aktionswoche des Bundesumweltministeriums: Überall im Land zeigen Vorträge, Workshops und Spaziergänge, wie wir uns an den Klimawandel anpassen.",
+   "url": "https://www.bundesumweltministerium.de/themen/klimaanpassung/woche-der-klimaanpassung",
+   "sdgs": [
+    11,
+    13
    ],
    "bne": true
   },
