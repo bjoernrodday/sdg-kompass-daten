@@ -10,12 +10,12 @@
    "sha256": "ed1d44867e019faa955af15f3ac9bf685d1727e799cb71e19a37ca3a717df9bf"
   },
   "sdgs.json": {
-   "version": 1797516827,
-   "sha256": "9d09dc989fcdb686078d562263c8f74ce4550f05dd971999b94a16475aefa49d"
+   "version": 1797524261,
+   "sha256": "dee48da024b2e401a27d865efaea7587bfee53082590052d79f0f53c7b448a6e"
   },
   "geschichte.json": {
-   "version": 1796311651,
-   "sha256": "e1102a4e1a8d5172bc4af2ea45ffd20b4c6f05a5eb72d4c33c3c4053f8165742"
+   "version": 1797524261,
+   "sha256": "25af6501e848d6aeb0232550a8eca1f48b7d569899419506744e8028dcaba05d"
   },
   "bne.json": {
    "version": 1796311651,
