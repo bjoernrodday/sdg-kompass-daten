@@ -10,8 +10,8 @@
    "sha256": "ed1d44867e019faa955af15f3ac9bf685d1727e799cb71e19a37ca3a717df9bf"
   },
   "sdgs.json": {
-   "version": 1797837613,
-   "sha256": "3af0765ecb91870f7ccd8229190e1ae14057bdae84c1508a257ebb5a1059b1cc"
+   "version": 1797853309,
+   "sha256": "e8dde4b88e20cae7cd3dd9792c8bed2fa0490067878e5ca1ae7e4e4931821b0b"
   },
   "geschichte.json": {
    "version": 1797837745,
@@ -22,16 +22,16 @@
    "sha256": "a9a4899dece93f9776f153baf5ebb79ab370cab17142c50a373ac5b3fc096372"
   },
   "kultur.json": {
-   "version": 1797837613,
-   "sha256": "ba56bb6b22562b9d93b41f75dbb215405e9eaf10c920b6316cfbc0c5e2d7179c"
+   "version": 1797853309,
+   "sha256": "5625fa42a5bdb2fbbb4988f285c16532ed45b0fa1db0ab79182715be0477b3ca"
   },
   "akteure.json": {
    "version": 1796478838,
    "sha256": "ccf00c89918451be6710f0887a5c42db9662d8306567c11cc68c3dc85e556b2b"
   },
   "ueberregional.json": {
-   "version": 1796311651,
-   "sha256": "f51ca54444c5830ebf804101242b6049688625c659342ad53cd1266e56a1bc96"
+   "version": 1797853309,
+   "sha256": "d60978e4a0e15eee95819c7f5361a0cf195642fb2e7db89d14fb5544feb05390"
   }
  }
 }

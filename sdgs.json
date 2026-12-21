@@ -20,8 +20,8 @@
       },
       {
         "text": "2025 galt in Deutschland etwa jede sechste Person als armutsgefährdet (16,1 Prozent). Sie hat weniger als 60 Prozent des mittleren Einkommens.",
-        "quelle": "Statistisches Bundesamt, 2026",
-        "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Lebensbedingungen-Armutsgefaehrdung/_inhalt.html"
+        "quelle": "Statistisches Bundesamt, SDG-Indikator 1.2.1",
+        "url": "https://sdg-indikatoren.de/1-2-1/"
       }
     ],
     "handeln": [
@@ -70,7 +70,7 @@
     "fakten": [
       {
         "text": "2025 hungerten rund 645 Millionen Menschen, etwa jeder dreizehnte Mensch. Die Zahl sinkt, aber zu langsam für das Ziel 2030.",
-        "quelle": "FAO u. a., Welternährungsbericht 2026",
+        "quelle": "Welthungerhilfe, Welternährungsbericht 2026",
         "url": "https://www.welthungerhilfe.de/hunger"
       },
       {
@@ -99,9 +99,9 @@
         "url": "https://www.unicef.org/press-releases/obesity-exceeds-underweight-first-time-among-school-age-children-and-adolescents"
       },
       {
-        "text": "2022 landeten in Deutschland rund 10,8 Millionen Tonnen Lebensmittel im Abfall. 58 % davon entstanden in privaten Haushalten, das sind 74,5 Kilogramm pro Kopf und Jahr.",
-        "quelle": "BMLEH, Zu gut für die Tonne (Daten 2022)",
-        "url": "https://www.zugutfuerdietonne.de/strategie/lebensmittelabfaelle-in-zahlen"
+        "text": "2024 landeten in Deutschland rund 9,1 Millionen Tonnen Lebensmittel im Abfall. Gut die Hälfte davon, 4,74 Millionen Tonnen, entstand in privaten Haushalten, das sind 56,7 Kilogramm pro Kopf und Jahr.",
+        "quelle": "Umweltbundesamt, 2026",
+        "url": "https://www.umweltbundesamt.de/presse/pressemitteilungen/lebensmittelabfaelle-haushalte-warfen-2024-deutlich"
       },
       {
         "text": "Über 970 Tafeln in Deutschland retten jedes Jahr rund 265.000 Tonnen Lebensmittel und geben sie an etwa 1,5 Millionen Menschen weiter. 94 % der 77.000 Helfenden arbeiten ehrenamtlich (2025).",
@@ -168,9 +168,9 @@
         "text": "Ernährungs- und Landwirtschaftsorganisation der UN"
       },
       {
-        "titel": "Zu gut für die Tonne!",
-        "url": "https://www.zugutfuerdietonne.de",
-        "text": "Bundesinitiative gegen Lebensmittelverschwendung"
+        "titel": "Umweltbundesamt: Lebensmittelabfälle",
+        "url": "https://www.umweltbundesamt.de/themen/abfall-ressourcen/abfallwirtschaft/abfallvermeidung/lebensmittelabfaelle",
+        "text": "Zahlen und Hintergründe zu Lebensmittelabfällen"
       }
     ]
   },
@@ -191,7 +191,7 @@
     "fakten": [
       {
         "text": "1990 starben 12,8 Millionen Kinder vor ihrem fünften Geburtstag, 2024 waren es 4,9 Millionen. Seit 2015 geht es aber langsamer voran.",
-        "quelle": "UNICEF / UN IGME, 2026",
+        "quelle": "UNICEF Deutschland, 2026",
         "url": "https://www.unicef.de/informieren/aktuelles/blog/-/kindersterblichkeit-weltweit-warum-sterben-kinder/274050"
       },
       {
@@ -306,13 +306,13 @@
     "fakten": [
       {
         "text": "Frauen und Mädchen wenden weltweit im Schnitt rund 2,5-mal so viel Zeit für unbezahlte Haus- und Sorgearbeit auf wie Männer.",
-        "quelle": "UN Women / UN DESA, Gender Snapshot 2026",
+        "quelle": "UN Women und UN DESA, Gender Snapshot 2026",
         "url": "https://unstats.un.org/sdgs/gender-snapshot/2026/GenderSnapshot2026.pdf"
       },
       {
-        "text": "2026 verdienten Frauen in Deutschland pro Stunde im Schnitt 15 Prozent weniger als Männer. Bei vergleichbarer Arbeit und Qualifikation waren es 6 Prozent.",
-        "quelle": "Statistisches Bundesamt, 2026",
-        "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_438_621.html"
+        "text": "2025 verdienten Frauen in Deutschland pro Stunde im Schnitt 16 Prozent weniger als Männer.",
+        "quelle": "Statistisches Bundesamt, Nachhaltigkeitsindikator 5.1.a",
+        "url": "https://dns-indikatoren.de/5-1-a/"
       }
     ],
     "handeln": [
@@ -361,13 +361,13 @@
     "fakten": [
       {
         "text": "2,1 Milliarden Menschen haben kein sicheres Trinkwasser, 3,4 Milliarden keine sichere Sanitärversorgung.",
-        "quelle": "WHO / UNICEF, 2025",
+        "quelle": "Bundesentwicklungsministerium, 2025",
         "url": "https://www.bmz.de/de/themen/wasser"
       },
       {
         "text": "Für ein einziges Baumwoll-T-Shirt braucht es schätzungsweise 2.700 Liter Wasser. Wie viel genau, hängt vom Anbau ab. Das nennt man „virtuelles Wasser“.",
-        "quelle": "Europäisches Parlament, 2025",
-        "url": "https://www.europarl.europa.eu/topics/de/article/20201208STO93327/fast-fashion-eu-gesetze-fur-einen-nachhaltigeren-textilkonsum"
+        "quelle": "Europäische Kommission, 2023",
+        "url": "https://ec.europa.eu/newsroom/clima/items/809173/"
       }
     ],
     "handeln": [
@@ -415,7 +415,7 @@
     "fakten": [
       {
         "text": "2024 lebten 655 Millionen Menschen ohne Strom, die meisten davon in Afrika südlich der Sahara.",
-        "quelle": "Tracking SDG 7, 2026",
+        "quelle": "Weltbank, Tracking SDG 7 2026",
         "url": "https://www.worldbank.org/en/news/press-release/2026/06/16/accelerating-universal-energy-access"
       },
       {
@@ -470,7 +470,7 @@
     "fakten": [
       {
         "text": "2024 waren rund 138 Millionen Kinder von Kinderarbeit betroffen, 54 Millionen davon unter gefährlichen Bedingungen. Das Ziel, Kinderarbeit bis 2025 zu beenden, wurde verfehlt.",
-        "quelle": "ILO / UNICEF, 2025",
+        "quelle": "UNICEF Deutschland, 2025",
         "url": "https://www.unicef.de/informieren/aktuelles/blog/-/kinderarbeit-fragen-und-antworten/275272"
       }
     ],
@@ -626,9 +626,9 @@
     ],
     "fakten": [
       {
-        "text": "58 Prozent aller Menschen lebten 2025 in Städten. 2050 werden es voraussichtlich 67 Prozent sein. Gezählt wird, was jedes Land selbst als Stadt einstuft.",
-        "quelle": "UN DESA / Destatis, 2025",
-        "url": "https://www.destatis.de/DE/Themen/Laender-Regionen/Internationales/Thema/bevoelkerung-arbeit-soziales/bevoelkerung/Stadtbevoelkerung.html"
+        "text": "58 Prozent aller Menschen lebten 2025 in Städten. Gezählt wird, was jedes Land selbst als Stadt einstuft.",
+        "quelle": "UN DESA, World Urbanization Prospects 2025 (Englisch)",
+        "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2024_key_messages_wup_2025.pdf"
       }
     ],
     "handeln": [
@@ -859,7 +859,7 @@
       {
         "text": "Rund eine Million Tier- und Pflanzenarten sind vom Aussterben bedroht.",
         "quelle": "Weltbiodiversitätsrat IPBES, 2019",
-        "url": "https://www.natur.sachsen.de/download/IPBES_Report_2019.pdf"
+        "url": "https://www.ipbes.net/news/Media-Release-Global-Assessment"
       },
       {
         "text": "Wälder bedecken etwa ein Drittel der Landfläche der Erde.",
