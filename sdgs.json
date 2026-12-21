@@ -76,7 +76,7 @@
       {
         "text": "2022 landeten weltweit rund 1,05 Milliarden Tonnen Lebensmittel aus Haushalten, Gastronomie und Handel im Müll. Rund 60 Prozent davon kamen aus Privathaushalten.",
         "quelle": "UNEP Food Waste Index 2024",
-        "url": "https://unric.org/de/unep-ein-fuenftel-aller-lebensmittel-wird-verschwendet-waehrend-783-millionen-menschen-hungern/"
+        "url": "https://news.un.org/en/story/2024/03/1148036"
       },
       {
         "text": "2025 litten rund 266 Millionen Menschen in 47 Ländern und Gebieten unter akutem Hunger. Wichtigste Ursache sind bewaffnete Konflikte, dazu kommen Wetterextreme und Wirtschaftskrisen.",
@@ -252,7 +252,7 @@
       {
         "text": "Unterziel 4.7 ist das einzige Unterziel, das ausdrücklich den Beitrag der Kultur zu nachhaltiger Entwicklung nennt.",
         "quelle": "Agenda 2030, 2015",
-        "url": "https://digitallibrary.un.org/record/3923923/files/A_RES_70_1-DE.pdf"
+        "url": "https://documents.un.org/api/symbol/access?s=A/RES/70/1&l=de"
       }
     ],
     "handeln": [
@@ -383,9 +383,9 @@
     ],
     "links": [
       {
-        "titel": "UN-Water",
-        "url": "https://www.unwater.org",
-        "text": "Alles zu Wasser in der UN (Englisch)"
+        "titel": "Umweltbundesamt: Wasser",
+        "url": "https://www.umweltbundesamt.de/themen/wasser",
+        "text": "Alles zu Wasser in Deutschland"
       },
       {
         "titel": "UN: Ziel 6 im Detail",
@@ -416,7 +416,7 @@
       {
         "text": "2024 lebten 655 Millionen Menschen ohne Strom, die meisten davon in Afrika südlich der Sahara.",
         "quelle": "Tracking SDG 7, 2026",
-        "url": "https://www.iea.org/news/655-million-people-still-living-without-electricity-underscore-urgent-need-to-deliver-on-universal-energy-access-target"
+        "url": "https://www.worldbank.org/en/news/press-release/2026/06/16/accelerating-universal-energy-access"
       },
       {
         "text": "In Deutschland deckten erneuerbare Energien 2025 rund 55 Prozent des Stromverbrauchs. Bei der Wärme waren es nur 19 Prozent, im Verkehr 8 Prozent.",
@@ -447,9 +447,9 @@
         "text": "Daten zu Ziel 7"
       },
       {
-        "titel": "IRENA",
-        "url": "https://www.irena.org",
-        "text": "Internationale Agentur für Erneuerbare Energien (Englisch)"
+        "titel": "Tracking SDG7",
+        "url": "https://www.seforall.org/publications/tracking-sdg7",
+        "text": "Jährlicher Bericht zum Stand von Ziel 7 (Englisch)"
       }
     ]
   },
@@ -827,8 +827,8 @@
     "links": [
       {
         "titel": "UN-Ozeandekade",
-        "url": "https://oceandecade.org",
-        "text": "Meeresforschung für nachhaltige Entwicklung (Englisch)"
+        "url": "https://ozeandekade.de",
+        "text": "Deutsches Komitee der UN-Ozeandekade"
       },
       {
         "titel": "UN: Ziel 14 im Detail",
@@ -969,8 +969,8 @@
     "fakten": [
       {
         "text": "Die Agenda 2030 wurde 2015 von allen 193 UN-Mitgliedsstaaten beschlossen und gilt für alle Länder – nicht nur für den Globalen Süden.",
-        "quelle": "Vereinte Nationen (UNRIC), 2026",
-        "url": "https://unric.org/de/17ziele/"
+        "quelle": "Bundesamt für Raumentwicklung der Schweiz (Englisch)",
+        "url": "https://www.are.admin.ch/en/2030-agenda-for-sustainable-development"
       }
     ],
     "handeln": [

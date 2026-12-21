@@ -2,28 +2,28 @@
  "schema": 1,
  "dateien": {
   "termine.json": {
-   "version": 1797237957,
-   "sha256": "0f7eaa85207f0a9e09a4da8aded5da0df6a16f34ab87fb18caa428325e3ef65f"
+   "version": 1797837745,
+   "sha256": "810041e739784fdad78839d73456c0afa82f4df5cef6b7473b5bed18be3409c8"
   },
   "links.json": {
    "version": 1796311651,
    "sha256": "ed1d44867e019faa955af15f3ac9bf685d1727e799cb71e19a37ca3a717df9bf"
   },
   "sdgs.json": {
-   "version": 1797524261,
-   "sha256": "dee48da024b2e401a27d865efaea7587bfee53082590052d79f0f53c7b448a6e"
+   "version": 1797837613,
+   "sha256": "3af0765ecb91870f7ccd8229190e1ae14057bdae84c1508a257ebb5a1059b1cc"
   },
   "geschichte.json": {
-   "version": 1797524261,
-   "sha256": "25af6501e848d6aeb0232550a8eca1f48b7d569899419506744e8028dcaba05d"
+   "version": 1797837745,
+   "sha256": "7d4a37898710e3e5ad2b66cd8abcde26e9482bf73f7b42d498c97a95eece284c"
   },
   "bne.json": {
    "version": 1796311651,
    "sha256": "a9a4899dece93f9776f153baf5ebb79ab370cab17142c50a373ac5b3fc096372"
   },
   "kultur.json": {
-   "version": 1796543830,
-   "sha256": "f69b41a8345acf2e82757e94f2f6cf619dee449b8ce56f55641a5693db4c69ce"
+   "version": 1797837613,
+   "sha256": "ba56bb6b22562b9d93b41f75dbb215405e9eaf10c920b6316cfbc0c5e2d7179c"
   },
   "akteure.json": {
    "version": 1796478838,
