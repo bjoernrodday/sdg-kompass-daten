@@ -832,6 +832,204 @@
     4
    ],
    "bne": true
+  },
+  {
+   "id": "agrarkongress-2027",
+   "titel": "Agrarkongress „Wasser sichern. Zukunft ernten.“",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-12"
+   },
+   "ort": "Berlin und online",
+   "text": "Wie kommt die Landwirtschaft mit Dürre und Hochwasser zurecht? Der Livestream ist ohne Anmeldung offen, die Plätze vor Ort sind schon vergeben.",
+   "url": "https://www.bundesumweltministerium.de/veranstaltung/bmukn-agrarkongress-2027",
+   "sdgs": [
+    2,
+    6,
+    13
+   ]
+  },
+  {
+   "id": "waermepumpe-2027-01",
+   "titel": "Online-Vortrag: So klappt es mit der Wärmepumpe",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-14"
+   },
+   "ort": "online",
+   "text": "Die Verbraucherzentrale Schleswig-Holstein erklärt, wann eine Wärmepumpe passt und welche Förderung es gibt. Kostenlos, mit Anmeldung.",
+   "url": "https://join.next.edudip.com/de/webinar/warmepumpe/2631286",
+   "sdgs": [
+    7,
+    13
+   ]
+  },
+  {
+   "id": "gruene-woche-2027",
+   "titel": "Grüne Woche",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-15",
+    "bis": "2027-01-24"
+   },
+   "ort": "Berlin",
+   "text": "Große Messe für Ernährung, Landwirtschaft und Gartenbau. Das Bundesumweltministerium zeigt an seinem Stand, wie sich Wasser schützen lässt. Mit Eintritt.",
+   "url": "https://www.gruenewoche.de/",
+   "sdgs": [
+    2,
+    6,
+    12
+   ]
+  },
+  {
+   "id": "heizung-2027-01",
+   "titel": "Online-Vortrag: Welche Heizung passt zu meinem Haus?",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-20"
+   },
+   "ort": "online",
+   "text": "Überblick der Verbraucherzentrale Schleswig-Holstein über klimafreundliche Heizungen, Regeln und Förderung. Kostenlos, mit Anmeldung.",
+   "url": "https://join.next.edudip.com/de/webinar/heizung/2631821",
+   "sdgs": [
+    7,
+    13
+   ]
+  },
+  {
+   "id": "tourismus-2027-01",
+   "titel": "Online-Seminar: Wie wird Reisen nachhaltiger?",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-28"
+   },
+   "ort": "online",
+   "text": "Ein Forschungsprojekt stellt vor, welche Regeln und Siegel den Tourismus nachhaltiger machen können. Kostenlos, mit Anmeldung.",
+   "url": "https://www.umweltbundesamt.de/service/termine/webseminar-instrumente-fuer-nachhaltige-tourismus",
+   "sdgs": [
+    8,
+    12
+   ]
+  },
+  {
+   "id": "spannungswechsel-2027",
+   "titel": "Zukunftskonferenz „Spannungswechsel“",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-02-09"
+   },
+   "ort": "Berlin",
+   "text": "Das Bundesumweltministerium lädt ein: Wie können Strom aus erneuerbaren Energien, Elektroautos und Wärmepumpen dem Klima schneller helfen? Mit Anmeldung.",
+   "url": "https://www.bundesumweltministerium.de/veranstaltung/zukunftskonferenz-spannungswechsel",
+   "sdgs": [
+    7,
+    9,
+    13
+   ]
+  },
+  {
+   "id": "waermepumpe-2027-02",
+   "titel": "Online-Vortrag: So klappt es mit der Wärmepumpe",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-02-25"
+   },
+   "ort": "online",
+   "text": "Die Verbraucherzentrale Schleswig-Holstein erklärt, wann eine Wärmepumpe passt und welche Förderung es gibt. Kostenlos, mit Anmeldung.",
+   "url": "https://join.next.edudip.com/de/webinar/warmepumpe/2631286",
+   "sdgs": [
+    7,
+    13
+   ]
+  },
+  {
+   "id": "forum-konsum-2027",
+   "titel": "Forum Nachhaltiger Konsum: Kreislaufwirtschaft im Alltag",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-03"
+   },
+   "ort": "online",
+   "text": "Reparieren, teilen, weniger verpacken: Fachleute und Teilnehmende sprechen darüber, wie Kreislaufwirtschaft im Alltag gelingt. Mit Anmeldung.",
+   "url": "https://nachhaltigerkonsum.info/forum-nachhaltiger-konsum-kreislaufwirtschaft-und-konsum",
+   "sdgs": [
+    12
+   ]
+  },
+  {
+   "id": "gwoe-2027",
+   "titel": "10 Jahre Gemeinwohl-Ökonomie Deutschland",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-05",
+    "bis": "2027-03-07"
+   },
+   "ort": "Nauen bei Berlin",
+   "text": "Drei Tage mit Vorträgen, Austausch und Fest rund um eine Wirtschaft, die dem Gemeinwohl dient. Mit Anmeldung.",
+   "url": "https://germany.econgood.org/10-jahre-gwoe-deutschland/",
+   "sdgs": [
+    8,
+    12,
+    17
+   ]
+  },
+  {
+   "id": "refill-2027-03",
+   "titel": "Online-Seminar: Neue Refill-Stationen gewinnen",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-16"
+   },
+   "ort": "online",
+   "text": "Der Verein a tip: tap zeigt, wie Du Läden und Einrichtungen dafür gewinnst, kostenlos Trinkwasser aufzufüllen. Kostenlos, mit Anmeldung.",
+   "url": "https://atiptap.org/events/erfolgreich-neue-refill-stationen-werben-maerz-2027/",
+   "sdgs": [
+    6,
+    12
+   ]
+  },
+  {
+   "id": "sdff-2027",
+   "titel": "Sustainable Development Future Forum",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-05-12"
+   },
+   "ort": "Berlin",
+   "text": "Jahreskonferenz der Stiftung Allianz für Entwicklung und Klima: Vorträge und Workshops zu Klimaschutz und Entwicklung. Mit Anmeldung.",
+   "url": "https://www.stiftung-aek.de/",
+   "sdgs": [
+    13,
+    17
+   ]
+  },
+  {
+   "id": "klimafestival-koeln-2027",
+   "titel": "Klimafestival Köln",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-10-01",
+    "bis": "2027-10-31"
+   },
+   "ort": "Köln",
+   "text": "Einen Monat lang Aktionen und Ideen für eine klimafreundliche Stadt. Wer mag, kann eigene Programmpunkte beitragen.",
+   "url": "https://www.klimaschutz.koeln/klimafestival/klimafestival-2027",
+   "sdgs": [
+    11,
+    13
+   ]
   }
  ]
 }
