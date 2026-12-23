@@ -1468,6 +1468,197 @@
    ],
    "bne": true,
    "zeit": "14:00–15:30 Uhr"
+  },
+  {
+   "id": "ohne-plastik-2027-01",
+   "titel": "Online-Vortrag: Leben ohne Plastik",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-12"
+   },
+   "ort": "online",
+   "text": "Warum Plastik zum Problem wurde und wie Du im Alltag mit weniger auskommst. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/leben-ohne-plastik-wege-aus-der-wegwerfgesellschaft-124302",
+   "sdgs": [
+    12,
+    14
+   ],
+   "zeit": "19:00–20:30 Uhr"
+  },
+  {
+   "id": "lebensmittel-retten-2027",
+   "titel": "Online-Vortrag: Genießen statt wegwerfen",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-02-09"
+   },
+   "ort": "online",
+   "text": "Eine halbe Stunde in der Mittagspause mit Tipps gegen Lebensmittelverschwendung. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/lunch-learn-geniessen-statt-wegwerfen-tipps-zur-lebensmittelrettung-127239",
+   "sdgs": [
+    2,
+    12
+   ],
+   "zeit": "12:30–13:00 Uhr"
+  },
+  {
+   "id": "fassadengruen-2027",
+   "titel": "Online-Seminar: Fassaden begrünen",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-02-11"
+   },
+   "ort": "online",
+   "text": "Welche Pflanzen passen, was die Wand verträgt und wie Grün das Stadtklima verbessert. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/mit-fassadenbegruenung-zu-mehr-wohnqualitaet-so-gehts-onlineseminar-126870",
+   "sdgs": [
+    11,
+    13,
+    15
+   ],
+   "zeit": "17:00–18:00 Uhr"
+  },
+  {
+   "id": "entsiegelung-2027",
+   "titel": "Online-Seminar: Von Grau zu Grün",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-02-23"
+   },
+   "ort": "online",
+   "text": "Was es bringt, versiegelte Flächen rund ums Haus zu öffnen, mit Beispielen und Kosten. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/von-grau-zu-gruen-was-entsiegelung-rund-ums-haus-bringt-onlineseminar-126872",
+   "sdgs": [
+    11,
+    13
+   ],
+   "zeit": "17:00–18:30 Uhr"
+  },
+  {
+   "id": "starkregen-2027",
+   "titel": "Online-Seminar: Schutz vor Starkregen",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-02-26"
+   },
+   "ort": "online",
+   "text": "Wie Starkregen entsteht und wie sich Haus und Grundstück schützen lassen. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/schutz-vor-starkregen-was-sie-tun-koennen-onlineseminar-126874",
+   "sdgs": [
+    11,
+    13
+   ],
+   "zeit": "17:00–18:30 Uhr"
+  },
+  {
+   "id": "waermeplanung-2027",
+   "titel": "Online-Vortrag: Kommunale Wärmeplanung",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-02"
+   },
+   "ort": "online",
+   "text": "Was der Wärmeplan Deiner Stadt oder Gemeinde für Dich bedeutet. Ohne Vorkenntnisse, kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/was-bedeutet-die-kommunale-waermeplanung-fuer-mich-127314",
+   "sdgs": [
+    7,
+    11,
+    13
+   ],
+   "zeit": "12:30–13:30 Uhr"
+  },
+  {
+   "id": "vorgarten-2027",
+   "titel": "Online-Seminar: Insektenfreundlicher Vorgarten",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-03"
+   },
+   "ort": "online",
+   "text": "Ideen und Pflanzen für kleine Flächen in Sonne und Schatten. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/vorgarten-gestalten-pflegeleicht-schoen-insektenfreundlich-onlineseminar-126877",
+   "sdgs": [
+    11,
+    15
+   ],
+   "zeit": "17:00–18:00 Uhr"
+  },
+  {
+   "id": "gruendach-2027",
+   "titel": "Online-Seminar: Dachbegrünung",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-10"
+   },
+   "ort": "online",
+   "text": "Ein Gründach auf Haus, Garage oder Carport: Aufbau, Nutzen und Tipps für die Umsetzung. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/dachbegruenung-fuer-ein-besseres-klima-am-eigenen-haus-onlineseminar-126878",
+   "sdgs": [
+    11,
+    13,
+    15
+   ],
+   "zeit": "17:00–18:00 Uhr"
+  },
+  {
+   "id": "klimaschutz-schmeckt-2027",
+   "titel": "Online-Seminar: Klimaschutz schmeckt",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-05-11"
+   },
+   "ort": "online",
+   "text": "Wie Du beim Einkaufen und Essen das Klima schonst. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/webseminar-klimaschutz-schmeckt-tipps-fuer-den-alltag-127693",
+   "sdgs": [
+    2,
+    12,
+    13
+   ],
+   "zeit": "18:00–19:30 Uhr"
+  },
+  {
+   "id": "ohne-plastik-2027-05",
+   "titel": "Online-Vortrag: Leben ohne Plastik",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-05-20"
+   },
+   "ort": "online",
+   "text": "Warum Plastik zum Problem wurde und wie Du im Alltag mit weniger auskommst. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/leben-ohne-plastik-wege-aus-der-wegwerfgesellschaft-127452",
+   "sdgs": [
+    12,
+    14
+   ],
+   "zeit": "19:00–20:30 Uhr"
+  },
+  {
+   "id": "stecker-solar-2027-06",
+   "titel": "Online-Vortrag: Stecker-Solargeräte",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-06-08"
+   },
+   "ort": "online",
+   "text": "Kleine Solaranlagen für Balkon und Terrasse: Was sie leisten und was zu beachten ist. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/steckersolargeraete-fuer-balkonterrasse-127872",
+   "sdgs": [
+    7,
+    13
+   ],
+   "zeit": "15:00–16:30 Uhr"
   }
  ]
 }
