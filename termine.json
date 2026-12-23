@@ -1659,6 +1659,59 @@
     13
    ],
    "zeit": "15:00–16:30 Uhr"
+  },
+  {
+   "id": "kuehle-wohnung-2027",
+   "titel": "Online-Vortrag: Wie bleibt die Wohnung im Sommer kühl?",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-06-11"
+   },
+   "ort": "online",
+   "text": "Rollo, Nachtlüftung, Ventilator oder Klimaanlage: Was hilft, und was braucht wie viel Strom? Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/einfach-erklaert-wie-bleibt-die-wohnung-im-sommer-kuehl-127764",
+   "sdgs": [
+    3,
+    11,
+    13
+   ],
+   "zeit": "12:30–13:30 Uhr"
+  },
+  {
+   "id": "energiesparen-2027-06",
+   "titel": "Online-Vortrag: Energiesparhäppchen",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-06-28"
+   },
+   "ort": "online",
+   "text": "In einer halben Stunde durch die Wohnung: einfache Tipps für Küche, Warmwasser und Heizung. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/energiesparhaeppchen-praktische-und-einfache-tipps-fuer-ihren-haushalt-127854",
+   "sdgs": [
+    7,
+    12,
+    13
+   ],
+   "zeit": "12:00–12:30 Uhr"
+  },
+  {
+   "id": "balkon-solar-2027-07",
+   "titel": "Online-Vortrag: Solarstrom vom Balkon",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-07-14"
+   },
+   "ort": "online",
+   "text": "Was vor dem Kauf einer Balkon-Solaranlage wichtig ist, auch zur Miete. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/solarstrom-selbst-erzeugen-mit-pvkleinstanlagen-127475",
+   "sdgs": [
+    7,
+    13
+   ],
+   "zeit": "19:00–20:00 Uhr"
   }
  ]
 }
