@@ -1030,6 +1030,444 @@
     11,
     13
    ]
+  },
+  {
+   "id": "veggie-trend-2027",
+   "titel": "Online-Vortrag: Vegetarisch und vegan essen",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-07"
+   },
+   "ort": "online",
+   "text": "Worauf kommt es an, um gut versorgt zu sein, und welche Siegel sind verlässlich? Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/online-veggietrend-126676",
+   "sdgs": [
+    3,
+    12
+   ],
+   "zeit": "17:00–18:00 Uhr"
+  },
+  {
+   "id": "digitaler-kolonialismus-2027",
+   "titel": "Online-Seminar: Digitaler Kolonialismus",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-12"
+   },
+   "ort": "online",
+   "text": "Wer verdient an Daten, Rohstoffen und Klickarbeit? Brot für die Welt richtet sich an alle, die in der Bildung tätig sind. Kostenlos.",
+   "url": "https://ewde.guestoo.de/public/event/d8b8993d-c1ae-4c7a-a1c0-e61c18eb4605?lang=de",
+   "sdgs": [
+    4,
+    10,
+    12
+   ],
+   "bne": true,
+   "zeit": "9:00–13:00 Uhr"
+  },
+  {
+   "id": "erdcharta-perspektiven-2027",
+   "titel": "Online-Workshop: Wessen Perspektive zählt?",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-14"
+   },
+   "ort": "online",
+   "text": "Globales Lernen ohne Vorurteile, für Menschen in der Bildungsarbeit. Zweiter Termin am 26. Januar. Beitrag 10 bis 60 Euro nach Wahl.",
+   "url": "https://erdcharta.de/veranstaltung/wessen-perspektive-zaehlt-machtkritische-methoden-in-der-bildungsarbeit/",
+   "sdgs": [
+    4,
+    10
+   ],
+   "bne": true,
+   "zeit": "10:00–13:00 Uhr"
+  },
+  {
+   "id": "schultuete-2027",
+   "titel": "Webinar: Was kommt in unsere Schultüte?",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-18"
+   },
+   "ort": "online",
+   "text": "Von der Kita in die Grundschule, nachhaltig gedacht. Für Menschen, die in Kitas und Schulen arbeiten. Kostenlos, mit Anmeldung.",
+   "url": "https://www.saveourfuture.de/akademie/laufende-angebote/webinare-zu-bne/",
+   "sdgs": [
+    4,
+    12
+   ],
+   "bne": true,
+   "zeit": "10:00–11:30 Uhr"
+  },
+  {
+   "id": "pluriverse-wege-2027",
+   "titel": "Online-Vortrag: Alternativen und Utopien",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-23"
+   },
+   "ort": "online",
+   "text": "Der indische Umweltaktivist Ashish Kothari stellt Initiativen aus aller Welt vor, die gerechter wirtschaften. Mit Anmeldung.",
+   "url": "https://konzeptwerk-neue-oekonomie.org/termin/alternativen-und-utopien/",
+   "sdgs": [
+    10,
+    13,
+    17
+   ],
+   "zeit": "11:00–13:00 Uhr"
+  },
+  {
+   "id": "konsum-klimakrise-2027",
+   "titel": "Online-Vortrag: Was hat mein Konsum mit der Klimakrise zu tun?",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-26"
+   },
+   "ort": "online",
+   "text": "Beispiele aus dem Alltag, etwas Psychologie und Tipps, die Spaß machen und Geld sparen. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/was-hat-mein-konsum-mit-der-klimakrise-zu-tun-124303",
+   "sdgs": [
+    12,
+    13
+   ],
+   "zeit": "19:00–20:30 Uhr"
+  },
+  {
+   "id": "erzaehlcafe-2027-01",
+   "titel": "Digitales Erzählcafé: Schulzeit",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-01-29"
+   },
+   "ort": "online",
+   "text": "Zuhören und aus dem eigenen Leben erzählen, mit Menschen aus ganz Deutschland. Kostenlos über Zoom.",
+   "url": "https://erzaehlcafes.org/digitale-erzaehlcafes/",
+   "sdgs": [
+    3,
+    10,
+    16
+   ],
+   "kultur": true,
+   "zeit": "18:00–19:30 Uhr"
+  },
+  {
+   "id": "balkon-solar-2027-02",
+   "titel": "Online-Vortrag: Strom vom Balkon, einfach erklärt",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-02-08"
+   },
+   "ort": "online",
+   "text": "So funktioniert eine Balkon-Solaranlage, auch zur Miete. In einfacher Sprache erklärt. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/einfach-erklaert-alles-wichtige-rund-um-balkonpv-124480",
+   "sdgs": [
+    7,
+    13
+   ],
+   "zeit": "19:00–20:00 Uhr"
+  },
+  {
+   "id": "ich-bin-wasser-2027",
+   "titel": "Online-Seminar: Ich bin Wasser",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-02-16"
+   },
+   "ort": "online",
+   "text": "Bildungsarbeit mit Kindern ab 8 Jahren aus der Sicht des Wassers. Für alle, die in der Bildung tätig sind. Kostenlos, mit Anmeldung.",
+   "url": "https://ewde.guestoo.de/public/event/33dbee8a-b51f-407b-bec2-5eb5179bfc09?lang=de",
+   "sdgs": [
+    4,
+    6
+   ],
+   "bne": true,
+   "zeit": "9:30–13:00 Uhr"
+  },
+  {
+   "id": "oercamp-global-2027",
+   "titel": "OERcamp.global",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-02-23",
+    "bis": "2027-02-24"
+   },
+   "ort": "online",
+   "text": "24 Stunden Programm rund um die Welt zu freien Bildungsmaterialien. Kostenlos, mit Anmeldung, Webseite auf Englisch.",
+   "url": "https://oercamp.de/veranstaltungen/global-2027/",
+   "sdgs": [
+    4,
+    17
+   ]
+  },
+  {
+   "id": "klima-mindset-2027",
+   "titel": "Online-Workshop: Vom Rückzug zur Verbundenheit",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-11"
+   },
+   "ort": "online",
+   "text": "Hallo Klima! aus Österreich zeigt, wie aus Sorge ums Klima wieder Lust auf Zukunft wird. Mit einem Klimapsychologen.",
+   "url": "https://halloklima.at/workshops/",
+   "sdgs": [
+    3,
+    13
+   ],
+   "zeit": "18:30–21:00 Uhr"
+  },
+  {
+   "id": "zeit-fuer-wandel-2027",
+   "titel": "Online-Workshop: Zeit für Wandel!",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-13"
+   },
+   "ort": "online",
+   "text": "Was wir aus Indien, Deutschland, Österreich und der Schweiz über gerechten Klimaschutz lernen können. Mit Anmeldung.",
+   "url": "https://konzeptwerk-neue-oekonomie.org/termin/zeit-fuer-wandel/",
+   "sdgs": [
+    10,
+    13,
+    17
+   ],
+   "zeit": "11:00–13:00 Uhr"
+  },
+  {
+   "id": "voices-border-2027",
+   "titel": "Online-Seminar: Voices from the Border",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-16"
+   },
+   "ort": "online",
+   "text": "Bildungsmaterial zum Thema Flucht, für alle, die mit Jugendlichen arbeiten. Teils auf Englisch. Kostenlos, mit Anmeldung.",
+   "url": "https://ewde.guestoo.de/public/event/f749b5bb-fef5-4a1b-9198-b3a06c74926b?lang=de",
+   "sdgs": [
+    4,
+    10,
+    16
+   ],
+   "bne": true,
+   "zeit": "9:30–13:00 Uhr"
+  },
+  {
+   "id": "regenwasser-2027",
+   "titel": "Online-Seminar: Regenwasser sinnvoll nutzen",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-16"
+   },
+   "ort": "online",
+   "text": "Sammeln, speichern und sparsam gießen, von der Regentonne bis zur Zisterne. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/regenwasser-sinnvoll-nutzen-tipps-fuer-garten-grundstueck-onlineseminar-126880",
+   "sdgs": [
+    6,
+    13
+   ],
+   "zeit": "17:00–18:30 Uhr"
+  },
+  {
+   "id": "nahrungsquelle-meer-2027",
+   "titel": "Online-Vortrag: Nahrungsquelle Meer",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-03-22"
+   },
+   "ort": "online",
+   "text": "Fangmethoden, Siegel und die „Gute Fischliste“, in einer halben Stunde am Mittag erklärt. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/lunch-learn-nahrungsquelle-meer-127689",
+   "sdgs": [
+    12,
+    14
+   ],
+   "zeit": "12:30–13:00 Uhr"
+  },
+  {
+   "id": "kleine-oase-2027",
+   "titel": "Online-Seminar: Kleine Oase, große Wirkung",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-04-05"
+   },
+   "ort": "online",
+   "text": "Mehr Grün auf Balkon, Fensterbank und am Hauseingang, auch zur Miete. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/kleine-oase-grosse-wirkung-begruenungsmoeglichkeiten-fuer-mieterinnen-i-onlineseminar-126881",
+   "sdgs": [
+    11,
+    15
+   ],
+   "zeit": "17:00–18:00 Uhr"
+  },
+  {
+   "id": "bundesgrundschultag-2027",
+   "titel": "Bundesgrundschultag",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-04-09",
+    "bis": "2027-04-11"
+   },
+   "ort": "Trier",
+   "text": "Kinderrechte, Demokratie und BNE in der Grundschule: Vorträge, Austausch und Besuche in Schulen. Mit Ticket.",
+   "url": "https://grundschulverband.de/events/bundesgrundschultag-2027-trier/",
+   "sdgs": [
+    4,
+    16
+   ],
+   "bne": true
+  },
+  {
+   "id": "garten-balkon-2027",
+   "titel": "Online-Vortrag: Mein Garten, mein Balkon",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-04-13"
+   },
+   "ort": "online",
+   "text": "Wie Gärten und Balkone insektenfreundlich werden und besser mit Hitze und Dürre zurechtkommen. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/online-mein-garten-mein-balkon-128239",
+   "sdgs": [
+    13,
+    15
+   ],
+   "zeit": "18:00–19:30 Uhr"
+  },
+  {
+   "id": "von-hier-2027",
+   "titel": "Online-Vortrag: Lebensmittel „von hier“",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-04-14"
+   },
+   "ort": "online",
+   "text": "Woran Du regionale Produkte wirklich erkennst und welchen Siegeln Du trauen kannst. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/online-lebensmittel-von-hier-128250",
+   "sdgs": [
+    12
+   ],
+   "zeit": "17:00–18:00 Uhr"
+  },
+  {
+   "id": "energy-sharing-2027",
+   "titel": "Online-Vortrag: Solarstrom mit der Nachbarschaft teilen",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-04-20"
+   },
+   "ort": "online",
+   "text": "Wie Energy Sharing funktioniert und was dabei zu beachten ist. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/energy-sharing-wie-kann-ich-meinen-nachbarn-mit-pvstrom-versorgen-127467",
+   "sdgs": [
+    7,
+    11
+   ],
+   "zeit": "19:00–20:00 Uhr"
+  },
+  {
+   "id": "wasser-ressource-2027",
+   "titel": "Online-Vortrag: Wasser, eine unendliche Ressource?",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-04-27"
+   },
+   "ort": "online",
+   "text": "Blaues, grünes, graues und virtuelles Wasser, dazu Spartipps für den Alltag. Kostenlos, mit Anmeldung.",
+   "url": "https://www.verbraucherzentrale.de/veranstaltungen/online-wasser-eine-unendliche-ressource-128242",
+   "sdgs": [
+    6,
+    13
+   ],
+   "zeit": "18:00–19:30 Uhr"
+  },
+  {
+   "id": "barcamp-medien-bne-2027",
+   "titel": "Online-Barcamp: Medienpädagogik und BNE",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-04-29"
+   },
+   "ort": "online",
+   "text": "Ein Tag zum Mitgestalten: Wie passen Digitales und Nachhaltigkeit in der Bildung zusammen? Kostenlos, mit Anmeldung.",
+   "url": "https://barcamps.eu/mubne27/",
+   "sdgs": [
+    4
+   ],
+   "bne": true,
+   "zeit": "9:30–17:00 Uhr"
+  },
+  {
+   "id": "bne-kleinste-2027",
+   "titel": "Webinar: BNE für die Kleinsten",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-06-30"
+   },
+   "ort": "online",
+   "text": "Nachhaltigkeit mit Kindern unter drei Jahren erfahrbar machen. Für Menschen, die in Kitas arbeiten. Kostenlos, mit Anmeldung.",
+   "url": "https://www.saveourfuture.de/akademie/laufende-angebote/webinare-zu-bne/",
+   "sdgs": [
+    4
+   ],
+   "bne": true,
+   "zeit": "16:00–17:30 Uhr"
+  },
+  {
+   "id": "verflochtene-welten-2027",
+   "titel": "Online-Seminar: Verflochtene Welten",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-09-07"
+   },
+   "ort": "online",
+   "text": "Wie Menschen in den Anden Natur verstehen. Für alle, die in der Bildung tätig sind. Kostenlos, mit Anmeldung.",
+   "url": "https://ewde.guestoo.de/public/event/5e32d326-c9e6-4861-b33a-07289b71560f?lang=de",
+   "sdgs": [
+    4,
+    15
+   ],
+   "bne": true,
+   "zeit": "9:00–13:00 Uhr"
+  },
+  {
+   "id": "bne-netzwerke-2027",
+   "titel": "Webinar: Zusammen erreicht man mehr",
+   "art": "veranstaltung",
+   "regel": {
+    "typ": "datum",
+    "von": "2027-11-17"
+   },
+   "ort": "online",
+   "text": "Wie Kitas mit Eltern und Partnern BNE gestalten. Für Menschen, die in Kitas arbeiten. Kostenlos, mit Anmeldung.",
+   "url": "https://www.saveourfuture.de/akademie/laufende-angebote/webinare-zu-bne/",
+   "sdgs": [
+    4,
+    17
+   ],
+   "bne": true,
+   "zeit": "14:00–15:30 Uhr"
   }
  ]
 }
